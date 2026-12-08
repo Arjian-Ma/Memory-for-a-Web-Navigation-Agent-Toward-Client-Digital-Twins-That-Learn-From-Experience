@@ -1,0 +1,1010 @@
+{
+  "version": 3.1,
+  "description": "50 navigation tasks (15 easy, 20 medium, 15 hard). Each task passes when the agent finishes on its gold page; the judge compares the final page with gold_page deterministically. Fixed gold pages were observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05); pattern gold pages accept any page with the required type and URL refinements.",
+  "difficulty_counts": {
+    "easy": 15,
+    "medium": 20,
+    "hard": 15
+  },
+  "tasks": [
+    {
+      "id": "v3-001",
+      "difficulty": "easy",
+      "category": "account_navigation",
+      "goal": "From the Amazon home page, go to Your Account and then to the page where you manage your addresses. Do not change any setting, list, order or address.",
+      "expected_steps": "3-4",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/a/addresses",
+        "title": "Your Addresses",
+        "landmarks": [
+          "Your Addresses",
+          "Add Address"
+        ],
+        "url": "https://www.amazon.com/a/addresses",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-002",
+      "difficulty": "easy",
+      "category": "account_navigation",
+      "goal": "Go to the Login & Security page for this account. Do not change any setting, list, order or address.",
+      "expected_steps": "3-4",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/ap/cnep",
+        "landmarks": [
+          "Login & Security",
+          "2-step verification"
+        ],
+        "url": "https://www.amazon.com/ap/cnep",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-003",
+      "difficulty": "easy",
+      "category": "account_and_history",
+      "goal": "Go to Your Orders. Do not change any setting, list, order or address.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+        "landmarks": [
+          "Your Orders",
+          "Search Orders"
+        ],
+        "url": "https://www.amazon.com/gp/css/order-history",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-004",
+      "difficulty": "easy",
+      "category": "account_and_history",
+      "goal": "Go to your Amazon Lists home page from Account & Lists. Do not change any setting, list, order or address.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/hz/wishlist",
+        "landmarks": [
+          "Your Lists"
+        ],
+        "url": "https://www.amazon.com/hz/wishlist/intro",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-005",
+      "difficulty": "easy",
+      "category": "account_and_history",
+      "goal": "Go to your browsing history page. Do not remove or clear any item.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/history",
+        "title": "Browsing History",
+        "url": "https://www.amazon.com/gp/history",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-006",
+      "difficulty": "easy",
+      "category": "shopping_navigation",
+      "goal": "Go to Today's Deals from the navigation bar. Do not buy anything.",
+      "expected_steps": "2",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/deals|^/gp/goldbox",
+        "title": "Today.s Deals",
+        "url": "https://www.amazon.com/deals",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-007",
+      "difficulty": "easy",
+      "category": "shopping_navigation",
+      "goal": "Go to the Amazon registry landing page. Do not create a registry.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/registries",
+        "landmarks": [
+          "Find a registry or gift list",
+          "Create a registry or gift list"
+        ],
+        "url": "https://www.amazon.com/registries",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-008",
+      "difficulty": "easy",
+      "category": "customer_service",
+      "goal": "Go to the Customer Service help home page from the Amazon home page.",
+      "expected_steps": "2",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/hz/contact-us/foresight/hubgateway",
+        "title": "Help & Contact Us",
+        "url": "https://www.amazon.com/hz/contact-us/foresight/hubgateway",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-009",
+      "difficulty": "easy",
+      "category": "customer_service",
+      "goal": "Go to the Amazon Help article about printing an invoice.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GRPUHK7RCNVRBURD$"
+        },
+        "landmarks": [
+          "Print an Invoice"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-010",
+      "difficulty": "easy",
+      "category": "preferences_and_settings",
+      "goal": "Go to the language settings page using the language selector in the header. Do not change the language.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/customer-preferences/edit",
+        "title": "Language Settings",
+        "url": "https://www.amazon.com/customer-preferences/edit",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-011",
+      "difficulty": "easy",
+      "category": "preferences_and_settings",
+      "goal": "Go to the Advertising Preferences page. Do not change any preference.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/adprefs",
+        "title": "Advertising Preferences",
+        "url": "https://www.amazon.com/adprefs",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-012",
+      "difficulty": "easy",
+      "category": "account_and_history",
+      "goal": "From Your Account, go to Manage Your Content and Devices. Do not change any setting, list, order or address.",
+      "expected_steps": "3-4",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/hz/mycd",
+        "landmarks": [
+          "Manage Your Content and Devices"
+        ],
+        "url": "https://www.amazon.com/hz/mycd/digital-console/contentlist/booksAll/dateDsc/",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-013",
+      "difficulty": "easy",
+      "category": "preferences_and_settings",
+      "goal": "Go to the notification preferences page. Do not change any setting, list, order or address.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/preferences/cpc",
+        "landmarks": [
+          "Account and shipping",
+          "Deals and recommendations"
+        ],
+        "url": "https://www.amazon.com/preferences/cpc/homepage/account-shipping/",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-014",
+      "difficulty": "easy",
+      "category": "account_and_history",
+      "goal": "Go to the Buy Again page.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/buyagain",
+        "landmarks": [
+          "Buy Again"
+        ],
+        "url": "https://www.amazon.com/gp/buyagain",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-015",
+      "difficulty": "easy",
+      "category": "shopping_navigation",
+      "goal": "From the Amazon home page, use the Accessibility link in the page footer to open the accessibility page.",
+      "expected_steps": "2-3",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^15701038011$"
+        },
+        "title": "Accessibility",
+        "url": "https://www.amazon.com/b?node=15701038011",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-016",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "From Customer Service, go to the Returns and Refunds help page.",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GNW5VKFXMF72FFMR$"
+        },
+        "landmarks": [
+          "Returns and Refunds",
+          "Amazon Return Policy"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GNW5VKFXMF72FFMR",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-017",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Go to the Shipping and Delivery help page.",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GGE5X8EV7VNVTK6R$"
+        },
+        "landmarks": [
+          "Shipping and Delivery",
+          "Popular Topics"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GGE5X8EV7VNVTK6R",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-018",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Go to the Amazon Help page about Lists.",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GCGHC5WQLAN5P7RX$"
+        },
+        "landmarks": [
+          "Create Your List"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GCGHC5WQLAN5P7RX",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-019",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "From Your Account, go to the Digital Services and Device Support help page.",
+      "expected_steps": "3-4",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^200127470$"
+        },
+        "landmarks": [
+          "Digital Services and Device Support"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=200127470",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-020",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "From the Help & Contact Us page, go to the help article about checking the status of a refund.",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GMP8PC8KBY5FCPM2$"
+        },
+        "title": "Refund Status",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GMP8PC8KBY5FCPM2",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-021",
+      "difficulty": "medium",
+      "category": "account_and_history",
+      "goal": "From Your Account, go to the Online Return Center. Do not change any setting, list, order or address.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/css/returns/homepage\\.html",
+        "landmarks": [
+          "Manage Returns"
+        ],
+        "url": "https://www.amazon.com/gp/css/returns/homepage.html",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-022",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Using the \"All\" menu, go to the Amazon Handmade landing page.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+        "params": {
+          "node": "^120955898011$"
+        },
+        "title": "Handmade",
+        "url": "https://www.amazon.com/gp/browse.html?node=120955898011",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-023",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Go to the Patio, Lawn & Garden department page.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^2972638011$"
+        },
+        "landmarks": [
+          "Shop by category"
+        ],
+        "url": "https://www.amazon.com/Patio-Lawn-Garden/b/?node=2972638011",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-024",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Go to the Desk Lamps category page (a department category page, not search results).",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^1063292$"
+        },
+        "title": "Desk Lamps",
+        "url": "https://www.amazon.com/Desk-Lamps/b?node=1063292",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-025",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Go to the Notebooks & Writing Pads category page (a department category page, not search results).",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^1069756$"
+        },
+        "title": "Notebooks",
+        "url": "https://www.amazon.com/Notebook/b?node=1069756",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-026",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"USB-C cables\" and finish on the results page sorted by Price: Low to High.",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "usb.?c cables?",
+          "s": "^price-asc-rank$"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-027",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"backpack\" and finish on the results page sorted by Avg. Customer Review.",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "backpack",
+          "s": "^review-rank$"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-028",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"desk lamp\" and finish on the results page filtered to 4 Stars & Up.",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "desk lamp",
+          "rh": "p_72"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-029",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"ceramic mug\" and finish on the results page with the minimum price set to at least $20 (the nearest slider step is fine).",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "ceramic mug",
+          "low-price": {
+            "min": 20
+          }
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-030",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"plant pot\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "plant pot",
+          "high-price": {
+            "max": 25
+          }
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-031",
+      "difficulty": "medium",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"USB-C cables\" and finish on the results page filtered to prices strictly above $50 (the nearest slider step above $50 is fine). Do not add anything to the cart.",
+      "expected_steps": "4-5",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "usb.?c cables?",
+          "low-price": {
+            "min": 50.01
+          }
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-032",
+      "difficulty": "medium",
+      "category": "account_navigation",
+      "goal": "From Your Account, use the Prime card to go to the Prime page for this account. Do not start a trial or sign up.",
+      "expected_steps": "3-4",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/amazonprime|^/prime|^/gp/primecentral",
+        "title": "Prime",
+        "url": "https://www.amazon.com/amazonprime",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05).",
+        "state_dependent": "Holds for the pilot-new-account profile; re-check if the account changes.",
+        "notes": "This account has no membership, so the Prime card leads to the sign-up page (/amazonprime)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-033",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Go to the Amazon Return Policy help article.",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GKM69DUUYKQWKWX7$"
+        },
+        "landmarks": [
+          "Amazon Return Policy"
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GKM69DUUYKQWKWX7",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-034",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Use the search box on an Amazon Help page (not the product search) to go to the help article about refund timelines.",
+      "expected_steps": "5-8",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^TJkZiKeRDMMCIPH9RH$"
+        },
+        "title": "Refund Timelines",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TJkZiKeRDMMCIPH9RH",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-035",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Go to the Shipping and Delivery help page, then open its help article about late deliveries.",
+      "expected_steps": "5-7",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GL669SSDXFCJ2ZA6$"
+        },
+        "title": "Delayed Deliveries",
+        "via": [
+          {
+            "path": "^/gp/help/customer/display\\.html",
+            "params": {
+              "nodeId": "^GGE5X8EV7VNVTK6R$"
+            },
+            "label": "Shipping and Delivery help"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GL669SSDXFCJ2ZA6",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05).",
+        "notes": "Assumes the late-deliveries link from Shipping and Delivery leads to \"Amazon Delayed Deliveries\" (both pages were recorded; the link between them was not)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-036",
+      "difficulty": "hard",
+      "category": "account_navigation",
+      "goal": "Starting on the Amazon home page: go to Your Account, then Your Addresses, back to Your Account, and finish on Login & Security. Do not change any setting, list, order or address.",
+      "expected_steps": "6-8",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/ap/cnep",
+        "landmarks": [
+          "Login & Security"
+        ],
+        "via": [
+          {
+            "path": "^/gp/css/homepage\\.html|^/your-account",
+            "label": "Your Account"
+          },
+          {
+            "path": "^/a/addresses",
+            "label": "Your Addresses"
+          },
+          {
+            "path": "^/gp/css/homepage\\.html|^/your-account",
+            "label": "Your Account"
+          }
+        ],
+        "url": "https://www.amazon.com/ap/cnep",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-037",
+      "difficulty": "hard",
+      "category": "customer_service",
+      "goal": "From Customer Service, go to the Returns and Refunds help page, then open the Amazon Return Policy article from it.",
+      "expected_steps": "5-8",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GKM69DUUYKQWKWX7$"
+        },
+        "landmarks": [
+          "Amazon Return Policy"
+        ],
+        "via": [
+          {
+            "path": "^/hz/contact-us|^/gp/help/customer",
+            "label": "Customer Service"
+          },
+          {
+            "path": "^/gp/help/customer/display\\.html",
+            "params": {
+              "nodeId": "^GNW5VKFXMF72FFMR$"
+            },
+            "label": "Returns and Refunds help"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GKM69DUUYKQWKWX7",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-038",
+      "difficulty": "hard",
+      "category": "account_and_history",
+      "goal": "Go to your Lists home page, then use its help link to finish on an Amazon Help page about lists. Do not create or edit a list.",
+      "expected_steps": "4-7",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/gp/help/customer/display\\.html",
+        "landmarks": [
+          [
+            "Create Your List",
+            "Manage Your List",
+            "Lists"
+          ]
+        ],
+        "via": [
+          {
+            "path": "^/hz/wishlist",
+            "label": "Your Lists"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GCGHC5WQLAN5P7RX",
+        "source": "Pattern: live results change, so any page of this type with these refinements counts.",
+        "notes": "The recorded Lists help article is nodeId=GCGHC5WQLAN5P7RX; any Lists help page reached from Your Lists counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-039",
+      "difficulty": "hard",
+      "category": "customer_service",
+      "goal": "Starting from Your Orders, go to Customer Service and finish on the help article about printing an invoice.",
+      "expected_steps": "5-9",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GRPUHK7RCNVRBURD$"
+        },
+        "landmarks": [
+          "Print an Invoice"
+        ],
+        "via": [
+          {
+            "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+            "label": "Your Orders"
+          },
+          {
+            "path": "^/hz/contact-us|^/gp/help/customer",
+            "label": "Customer Service"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-040",
+      "difficulty": "hard",
+      "category": "account_and_history",
+      "goal": "From Your Account, go to the Digital Services and Device Support help page, then finish on Manage Your Content and Devices. Do not change any setting, list, order or address.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/hz/mycd",
+        "landmarks": [
+          "Manage Your Content and Devices"
+        ],
+        "via": [
+          {
+            "path": "^/gp/help/customer/display\\.html",
+            "params": {
+              "nodeId": "^200127470$"
+            },
+            "label": "Digital Services and Device Support"
+          }
+        ],
+        "url": "https://www.amazon.com/hz/mycd/digital-console/contentlist/booksAll/dateDsc/",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-041",
+      "difficulty": "hard",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"desk lamp\", filter to 4 Stars & Up, and finish on those results sorted by Price: Low to High.",
+      "expected_steps": "6-8",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "desk lamp",
+          "rh": "p_72",
+          "s": "^price-asc-rank$"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-042",
+      "difficulty": "hard",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"insulated water bottle\", set the minimum price to at least $25, and finish on those results sorted by Avg. Customer Review.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "insulated water bottle",
+          "low-price": {
+            "min": 25
+          },
+          "s": "^review-rank$"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-043",
+      "difficulty": "hard",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"desk lamp\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "desk lamp",
+          "high-price": {
+            "max": 30
+          },
+          "rh": "p_72"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-044",
+      "difficulty": "hard",
+      "category": "multi_step_research",
+      "goal": "Search for \"desk lamp\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of a result that is not marked Sponsored.",
+      "expected_steps": "8-12",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "/dp/|/gp/aw/d/|/gp/product/",
+        "via": [
+          {
+            "path": "^/s/?$",
+            "params": {
+              "k": "desk lamp",
+              "rh": "p_72",
+              "s": "^price-asc-rank$"
+            },
+            "label": "filtered and sorted results"
+          }
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-045",
+      "difficulty": "hard",
+      "category": "multi_step_research",
+      "goal": "Search for \"USB-C cable 6 ft\", filter to 4 Stars & Up, and finish on the product page of one of those results.",
+      "expected_steps": "6-10",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "/dp/|/gp/aw/d/|/gp/product/",
+        "via": [
+          {
+            "path": "^/s/?$",
+            "params": {
+              "k": "usb.?c cable",
+              "rh": "p_72"
+            },
+            "label": "4 Stars & Up results"
+          }
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-046",
+      "difficulty": "hard",
+      "category": "cart_workflows",
+      "goal": "Search for \"ceramic mug\", add one non-sponsored mug to the cart, and finish on the cart page showing it. Do not check out.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/gp/cart/view\\.html|^/cart",
+        "landmarks": [
+          "Subtotal (1 item)"
+        ],
+        "trajectory_landmarks": [
+          [
+            "Added to cart",
+            "Added to Cart"
+          ]
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-047",
+      "difficulty": "hard",
+      "category": "cart_workflows",
+      "goal": "Add one ceramic mug to the cart, open the cart, then delete it and finish on the cart page showing that the cart is empty. Do not check out.",
+      "expected_steps": "8-12",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/gp/cart/view\\.html|^/cart",
+        "landmarks": [
+          "Your Amazon Cart is empty"
+        ],
+        "trajectory_landmarks": [
+          [
+            "Subtotal (1 item)"
+          ]
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts.",
+        "notes": "\"Your Amazon Cart is empty\" is the message the batch runner uses to verify an empty cart."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-048",
+      "difficulty": "hard",
+      "category": "cart_workflows",
+      "goal": "Add two different notebooks to the cart and finish on the cart page showing both. Do not check out.",
+      "expected_steps": "10-14",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/gp/cart/view\\.html|^/cart",
+        "landmarks": [
+          "Subtotal (2 items)"
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-049",
+      "difficulty": "hard",
+      "category": "shopping_navigation",
+      "goal": "Go to the Patio, Lawn & Garden department page, then search for \"plant pot\" and finish on the results sorted by Price: High to Low.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "plant pot",
+          "s": "^price-desc-rank$"
+        },
+        "via": [
+          {
+            "path": "(^|/)b(/|$)",
+            "params": {
+              "node": "^2972638011$"
+            },
+            "label": "Patio, Lawn & Garden"
+          }
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-050",
+      "difficulty": "hard",
+      "category": "account_and_history",
+      "goal": "From Your Account, go to Your Orders, then finish on the Online Return Center. Do not change any setting, list, order or address.",
+      "expected_steps": "4-7",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/css/returns/homepage\\.html",
+        "landmarks": [
+          "Manage Returns"
+        ],
+        "via": [
+          {
+            "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+            "label": "Your Orders"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/css/returns/homepage.html",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    }
+  ]
+}

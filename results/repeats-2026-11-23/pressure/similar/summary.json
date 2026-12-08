@@ -1,0 +1,56 @@
+{
+ "kind": "similar",
+ "runs": 2,
+ "conditions": {
+  "off": {
+   "runs": 1,
+   "passes": 0,
+   "pass_rate": 0.0,
+   "pass_rate_95ci": [
+    0.0,
+    0.793
+   ],
+   "mean_decisions": 0.0,
+   "mean_model_calls": 1.0,
+   "runs_with_rejected_done": 0,
+   "mean_tokens": 0.0,
+   "mean_seconds": 11.05,
+   "terminations": {
+    "error": 1
+   },
+   "pass_rate_by_group": {
+    "same product, other price": "0/1"
+   }
+  },
+  "on": {
+   "runs": 1,
+   "passes": 0,
+   "pass_rate": 0.0,
+   "pass_rate_95ci": [
+    0.0,
+    0.793
+   ],
+   "mean_decisions": 2.0,
+   "mean_model_calls": 3.0,
+   "runs_with_rejected_done": 0,
+   "mean_tokens": 0.0,
+   "mean_seconds": 36.02,
+   "terminations": {
+    "error": 1
+   },
+   "scenarios": {
+    "explore": 1
+   },
+   "pass_rate_by_scenario": {
+    "explore": "0/1"
+   },
+   "mean_replayed_steps": 2.0,
+   "runs_where_a_replayed_route_broke": 0,
+   "runs_that_left_the_plan": 0,
+   "runs_with_replans": 0,
+   "pass_rate_by_group": {
+    "same product, other price": "0/1"
+   }
+  }
+ }
+}

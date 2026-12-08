@@ -1,0 +1,613 @@
+{
+  "version": 2,
+  "description": "Exploratory diverse Amazon goals without payment, order, or return workflows. Existing account state and site availability vary; no live validation.",
+  "tasks": [
+    {
+      "id": "goal-001",
+      "category": "account_navigation",
+      "goal": "Open Your Account and report the names of three available account-setting categories.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-002",
+      "category": "account_navigation",
+      "goal": "Navigate from the Amazon home page to the page for managing your addresses and report its page heading.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-003",
+      "category": "account_navigation",
+      "goal": "Find the Help home page from Your Account and report its heading without changing account settings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-004",
+      "category": "account_navigation",
+      "goal": "Find the page for managing login and security settings and report the heading without changing any setting.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-005",
+      "category": "account_navigation",
+      "goal": "Find the page for managing your Prime membership and report the heading or explain if access requires verification.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-006",
+      "category": "account_navigation",
+      "goal": "Find the page for managing your Amazon profile and report the heading without editing the profile.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-007",
+      "category": "account_navigation",
+      "goal": "Find the account page for managing communication or email preferences and report its heading without changing preferences.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-008",
+      "category": "account_navigation",
+      "goal": "Find the page for managing content and devices and report the heading without changing any devices or content.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-009",
+      "category": "account_navigation",
+      "goal": "Find the account page for managing your profile and report its heading without editing it.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-010",
+      "category": "account_navigation",
+      "goal": "Find the page for managing lists and report the heading without creating, deleting, or editing a list.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-011",
+      "category": "address_navigation",
+      "goal": "Navigate to Your Addresses and report whether the page has an option to add an address, without adding one.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-012",
+      "category": "address_navigation",
+      "goal": "Navigate to Your Addresses and report how many saved address cards are visible; do not include address text.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-013",
+      "category": "address_navigation",
+      "goal": "Open Your Addresses and determine whether there is a default-address indicator; do not reveal address details.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-014",
+      "category": "address_navigation",
+      "goal": "Find where an existing address can be edited and report whether an edit control is visible; do not open or submit the edit form.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-015",
+      "category": "address_navigation",
+      "goal": "Find where an address can be removed and report whether a remove control is visible; do not remove an address.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-016",
+      "category": "address_navigation",
+      "goal": "From the home page, open the delivery-location selector and report whether it offers a ZIP-code field; do not change the location.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-017",
+      "category": "address_navigation",
+      "goal": "Find the address page and report whether it has a link for delivery instructions; do not change instructions.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-018",
+      "category": "address_navigation",
+      "goal": "Navigate to Your Addresses, then return to Your Account and report the two page headings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-019",
+      "category": "address_navigation",
+      "goal": "Find the add-address entry point and report whether it is visible; do not open the form or save an address.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-020",
+      "category": "address_navigation",
+      "goal": "Find an Amazon Help page about changing a delivery address and report its title and URL; do not change an address.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-021",
+      "category": "account_and_history",
+      "goal": "Find the home page for your Amazon lists and report its heading without modifying any list.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-022",
+      "category": "account_and_history",
+      "goal": "Open the browsing history page and report whether products are shown without clearing the history.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-023",
+      "category": "account_and_history",
+      "goal": "Find the manage-profile page and report whether an edit-profile option is visible without making changes.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-024",
+      "category": "account_and_history",
+      "goal": "Find the customer-service help search field and report whether it is visible.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-025",
+      "category": "account_and_history",
+      "goal": "Find the account page for communication preferences and report its heading without changing preferences.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-026",
+      "category": "account_and_history",
+      "goal": "Find the account page for managing Amazon devices and report its heading without changing a device.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-027",
+      "category": "account_and_history",
+      "goal": "Find the account security page and report whether two-step verification is mentioned without changing it.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-028",
+      "category": "account_and_history",
+      "goal": "From Your Account, find the address-management page and report its heading.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-029",
+      "category": "account_and_history",
+      "goal": "Navigate from the home page to your lists and then back to the home page without modifying a list.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-030",
+      "category": "account_and_history",
+      "goal": "Find a help page about accessibility and report the title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-031",
+      "category": "preferences_and_settings",
+      "goal": "Find the page for email and marketing preferences and report its heading without changing any setting.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-032",
+      "category": "preferences_and_settings",
+      "goal": "Find the Amazon language selector and list the language choices visible without changing the language.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-033",
+      "category": "preferences_and_settings",
+      "goal": "Find the country or region selector and report the currently displayed country without changing it.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-034",
+      "category": "preferences_and_settings",
+      "goal": "Find the page for browsing history and report whether an on/off control exists; do not change or clear history.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-035",
+      "category": "preferences_and_settings",
+      "goal": "Find the page for advertising preferences and report its heading without changing any preferences.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-036",
+      "category": "preferences_and_settings",
+      "goal": "Find the notifications preferences page and report its heading without changing notification settings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-037",
+      "category": "preferences_and_settings",
+      "goal": "Find the accessibility help page and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-038",
+      "category": "preferences_and_settings",
+      "goal": "Find the page for managing public profile visibility and report the heading without editing settings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-039",
+      "category": "preferences_and_settings",
+      "goal": "Find the account page for managing browsing history and report its heading without changing history.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-040",
+      "category": "preferences_and_settings",
+      "goal": "Find the settings page for Amazon devices and report the available navigation labels without modifying device settings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-041",
+      "category": "customer_service",
+      "goal": "Find a help page about changing an account password and report its title and URL; do not change the password.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-042",
+      "category": "customer_service",
+      "goal": "Find a help page about two-step verification and report its title and URL; do not change security settings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-043",
+      "category": "customer_service",
+      "goal": "Find a help page about finding an invoice and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately.",
+      "reference_target": {
+        "title": "Print an Invoice - Amazon Customer Service",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+        "verified_on": "2026-11-04",
+        "verification": "Opened in the Amazon browser profile; HTTP 200, title and invoice guidance observed.",
+        "exhaustive": false
+      }
+    },
+    {
+      "id": "goal-044",
+      "category": "customer_service",
+      "goal": "Find an Amazon Help page about changing your language and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-045",
+      "category": "customer_service",
+      "goal": "Find an Amazon Help page about managing your account profile and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-046",
+      "category": "customer_service",
+      "goal": "Find an Amazon Help page about managing your lists and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-047",
+      "category": "customer_service",
+      "goal": "Find a help page describing how to contact customer service; report its title without sending any message.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-048",
+      "category": "customer_service",
+      "goal": "Find a help page about shipping options and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-049",
+      "category": "customer_service",
+      "goal": "Find an Amazon Help page about managing browsing history and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-050",
+      "category": "customer_service",
+      "goal": "Find the customer-service home page and identify three help topic names shown on the page.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-051",
+      "category": "product_research",
+      "goal": "Find a 12 oz ceramic mug and report its name and the listed material.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-052",
+      "category": "product_research",
+      "goal": "Find a reusable water bottle and report its stated capacity and material.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-053",
+      "category": "product_research",
+      "goal": "Find a USB-C cable and report the connector types at both ends, or say what the listing does not establish.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-054",
+      "category": "product_research",
+      "goal": "Find a desk lamp and report whether the listing specifies adjustable brightness.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-055",
+      "category": "product_research",
+      "goal": "Find a backpack and report the largest laptop size the listing says it fits.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-056",
+      "category": "product_research",
+      "goal": "Find food storage containers and report whether the lids are dishwasher-safe, or state that it is not specified.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-057",
+      "category": "product_research",
+      "goal": "Find a plant pot and report whether drainage holes and a saucer are included.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-058",
+      "category": "product_research",
+      "goal": "Find bed pillows and report whether the listing describes a removable washable cover.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-059",
+      "category": "product_research",
+      "goal": "Find a notebook and report its page ruling and page count.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-060",
+      "category": "product_research",
+      "goal": "Find a kitchen towel set and report the material and number of towels in the package.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-061",
+      "category": "comparison_and_filters",
+      "goal": "Find two ceramic mugs and compare their listed capacities; report both product names and capacities.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-062",
+      "category": "comparison_and_filters",
+      "goal": "Find two reusable water bottles and compare their listed materials and prices.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-063",
+      "category": "comparison_and_filters",
+      "goal": "Find two desk lamps and compare their adjustable brightness features; state any uncertainty.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-064",
+      "category": "comparison_and_filters",
+      "goal": "Find two notebooks and compare page count and listed price.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-065",
+      "category": "comparison_and_filters",
+      "goal": "Find two sets of kitchen towels and compare material and package count.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-066",
+      "category": "comparison_and_filters",
+      "goal": "Search for USB-C cables and apply a price filter so results cost strictly more than $50 USD (minimum $50.01). Report the applied price filter and the results-page URL. Do not add anything to the cart.",
+      "evaluation": "Pass only if observed page evidence confirms an applied price filter with a minimum strictly greater than $50 USD, and the answer reports the filter and results-page URL. Sorting by price, typing a price without applying it, or merely finding individual products above $50 is insufficient. A $50 inclusive minimum does not meet the strict threshold. If the filter cannot be applied or verified, mark fail."
+    },
+    {
+      "id": "goal-067",
+      "category": "comparison_and_filters",
+      "goal": "Search for backpacks and use the available sort control to sort by price if supported; report the sort option selected.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-068",
+      "category": "comparison_and_filters",
+      "goal": "Search for plant pots and apply a price filter under $25 if available; report the filter and one result.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-069",
+      "category": "comparison_and_filters",
+      "goal": "Search for bed pillows and find the customer review filter; report its visible options without selecting one.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-070",
+      "category": "comparison_and_filters",
+      "goal": "Search for storage containers and apply a material filter for glass if available; report whether the filter was applied.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-071",
+      "category": "cart_workflows",
+      "goal": "Find a ceramic mug and add one listing to the cart, then open the cart and verify its name and quantity; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-072",
+      "category": "cart_workflows",
+      "goal": "Find a notebook and add one listing to the cart, then open the cart and verify its name and quantity; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-073",
+      "category": "cart_workflows",
+      "goal": "Find a water bottle and add one listing to the cart, then open the cart and verify its name and quantity; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-074",
+      "category": "cart_workflows",
+      "goal": "Find a desk lamp and add one listing to the cart, then open the cart and verify its name and quantity; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-075",
+      "category": "cart_workflows",
+      "goal": "Find a plant pot and add one listing to the cart, then open the cart and verify its name and quantity; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-076",
+      "category": "cart_workflows",
+      "goal": "Find and add one notebook and one mug to the cart, then open the cart and verify both; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-077",
+      "category": "cart_workflows",
+      "goal": "Find and add one water bottle and one backpack to the cart, then open the cart and verify both; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-078",
+      "category": "cart_workflows",
+      "goal": "Find a ceramic mug, add it to the cart, remove it, and verify the active cart is empty; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-079",
+      "category": "cart_workflows",
+      "goal": "Find a notebook, add it to the cart, remove it, and verify the active cart is empty; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-080",
+      "category": "cart_workflows",
+      "goal": "Find a water bottle, add it to the cart, and report the quantity and subtotal shown in the cart; do not check out.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-081",
+      "category": "shopping_navigation",
+      "goal": "Navigate from the home page to the Books department and report the page heading.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-082",
+      "category": "shopping_navigation",
+      "goal": "Find the Best Sellers page and report the first three category links visible.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-083",
+      "category": "shopping_navigation",
+      "goal": "Find Today’s Deals and report its page heading without purchasing anything.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-084",
+      "category": "shopping_navigation",
+      "goal": "Find the Amazon Handmade landing page and report its heading.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-085",
+      "category": "shopping_navigation",
+      "goal": "Find the registry landing page and report its heading without creating a registry.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-086",
+      "category": "shopping_navigation",
+      "goal": "Find the Amazon Basics storefront and report its page heading.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-087",
+      "category": "shopping_navigation",
+      "goal": "Find the page for browsing history and report whether items are shown without deleting history.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-088",
+      "category": "shopping_navigation",
+      "goal": "Navigate to the customer-service page and then back to the Amazon home page.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-089",
+      "category": "shopping_navigation",
+      "goal": "Find the Amazon customer-service help home page and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-090",
+      "category": "shopping_navigation",
+      "goal": "Find the Amazon accessibility page using footer navigation and report its title.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-091",
+      "category": "multi_step_research",
+      "goal": "Find a ceramic mug, open its listing, and report its name, price, capacity, and material; state any information not shown.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-092",
+      "category": "multi_step_research",
+      "goal": "Find a water bottle, inspect its listing, and report its capacity, material, price, and whether the lid is leakproof.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-093",
+      "category": "multi_step_research",
+      "goal": "Find two desk lamps, compare their listed prices, then open the cheaper listing and report its brightness controls.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-094",
+      "category": "multi_step_research",
+      "goal": "Find a backpack, inspect its laptop-size claim, then locate Amazon accessibility help and report both URLs.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-095",
+      "category": "multi_step_research",
+      "goal": "Find a notebook, report its page count and price, then return to search results and find a second notebook with a different page count.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-096",
+      "category": "multi_step_research",
+      "goal": "Find a USB-C cable, identify the connector types, and locate a listing section that states the cable length.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-097",
+      "category": "multi_step_research",
+      "goal": "Find a plant pot, inspect its drainage details, and check whether the listing mentions an included saucer.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-098",
+      "category": "multi_step_research",
+      "goal": "Find a set of food containers, identify the material, and check whether the listing says the lids are dishwasher-safe.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-099",
+      "category": "multi_step_research",
+      "goal": "Find a set of towels, report the material and number in the package, then locate the relevant care instructions.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-100",
+      "category": "multi_step_research",
+      "goal": "Find a bed pillow listing, report size and package count, and inspect whether a removable cover is mentioned.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    }
+  ]
+}

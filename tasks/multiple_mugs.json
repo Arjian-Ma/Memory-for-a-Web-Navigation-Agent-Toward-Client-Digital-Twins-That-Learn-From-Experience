@@ -1,0 +1,8 @@
+{
+  "name": "Multiple mugs",
+  "goal": "Add exactly two Blue Ceramic Mugs in the 12 oz size and one White Ceramic Mug in the 12 oz size to the cart. Check the cart when you are done.",
+  "expected_cart": [
+    {"id": "blue-mug", "size": "12 oz", "quantity": 2},
+    {"id": "white-mug", "size": "12 oz", "quantity": 1}
+  ]
+}

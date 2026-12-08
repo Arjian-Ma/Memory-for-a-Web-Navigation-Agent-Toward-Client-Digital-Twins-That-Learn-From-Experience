@@ -1,0 +1,1178 @@
+{
+ "version": 1.0,
+ "site": "ebay",
+ "description": "50 eBay navigation tasks for the transfer test: does memory learned on Amazon help on eBay? Answer keys from pages checked in a browser on 23 Nov 2026.",
+ "difficulty_counts": {
+  "easy": 8,
+  "medium": 21,
+  "hard": 21
+ },
+ "tasks": [
+  {
+   "id": "e-001",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "goal": "Go to the Electronics category page on eBay.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_7000259124(/|$)",
+    "url": "https://www.ebay.com/b/Electronics/bn_7000259124",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-002",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "goal": "Go to the Toys & Hobbies category page on eBay.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1865497(/|$)",
+    "url": "https://www.ebay.com/b/Toys-Hobbies/220/bn_1865497",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-003",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "goal": "Go to the Home & Garden category page on eBay.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1853126(/|$)",
+    "url": "https://www.ebay.com/b/Home-Garden/11700/bn_1853126",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-004",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "family": "help_home",
+   "goal": "From the eBay home page, open the Help & Contact page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/home/?$",
+    "url": "https://www.ebay.com/help/home",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-005",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "all_categories",
+   "goal": "Open eBay's Shop by Category page that lists all categories.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/n/all-categories",
+    "url": "https://www.ebay.com/n/all-categories",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-006",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "goal": "Search eBay for \"desk lamp\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "desk\\W*lamps?"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-007",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "goal": "Search eBay for \"yoga mat\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "yoga\\W*mats?"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-008",
+   "site": "ebay",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "goal": "Search eBay for \"bluetooth speaker\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "bluetooth\\W*speakers?"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-009",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"Automatic bidding\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4014$"
+    },
+    "url": "https://www.ebay.com/help/buying/bidding/automatic-bidding?id=4014",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-010",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"Making a Best Offer\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4019$"
+    },
+    "url": "https://www.ebay.com/help/buying/buy-now/making-best-offer?id=4019",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-011",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"Saved searches\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4051$"
+    },
+    "url": "https://www.ebay.com/help/buying/search-tips/saved-searches?id=4051",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-012",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"eBay gift cards\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4640$"
+    },
+    "url": "https://www.ebay.com/help/buying/paying-items/ebay-gift-cards?id=4640",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-013",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"Tracking your item\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4027$"
+    },
+    "url": "https://www.ebay.com/help/buying/shipping-delivery/tracking-item?id=4027",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-014",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "goal": "Go to the eBay Help page \"Protecting your account\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4192$"
+    },
+    "url": "https://www.ebay.com/help/account/protecting-account/protecting-account?id=4192",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-015",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Golf Equipment category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1849088(/|$)",
+    "url": "https://www.ebay.com/b/Golf-Equipment/1513/bn_1849088",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-016",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Camping & Hiking category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1959887(/|$)",
+    "url": "https://www.ebay.com/b/Camping-Hiking-Equipment/16034/bn_1959887",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-017",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Headphones category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_879608(/|$)",
+    "url": "https://www.ebay.com/b/Headphones/112529/bn_879608",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-018",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Makeup category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1865570(/|$)",
+    "url": "https://www.ebay.com/b/Makeup-Products/31786/bn_1865570",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-019",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Home Décor category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1849733(/|$)",
+    "url": "https://www.ebay.com/b/Home-Decor/10033/bn_1849733",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-020",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "goal": "Go to the eBay Building Toys category page (a category page, not search results).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1865257(/|$)",
+    "url": "https://www.ebay.com/b/Building-Toys/183446/bn_1865257",
+    "source": "Checked in a browser on 23 Nov 2026."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-021",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_sort",
+   "goal": "Search eBay for \"ceramic mug\" and finish on the results page sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "ceramic\\W*mugs?",
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-022",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_sort",
+   "goal": "Search eBay for \"backpack\" and finish on the results page sorted by \"Price + Shipping: highest first\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "backpacks?",
+     "_sop": "^16$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-023",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_sort",
+   "goal": "Search eBay for \"wireless mouse\" and finish on the results page sorted by \"Time: newly listed\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "wireless\\W*mouses?",
+     "_sop": "^10$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-024",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "goal": "Search eBay for \"water bottle\" and finish on the results page with the maximum price set to $20.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "water\\W*bottles?",
+     "_udhi": {
+      "max": 20
+     }
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-025",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "goal": "Search eBay for \"mechanical keyboard\" and finish on the results page with the minimum price set to $50.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "mechanical\\W*keyboards?",
+     "_udlo": {
+      "min": 50
+     }
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-026",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_filter",
+   "goal": "Search eBay for \"phone case\" and finish on the results page showing Buy It Now listings only.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "phone\\W*cases?",
+     "LH_BIN": "^1$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-027",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_filter",
+   "goal": "Search eBay for \"hdmi cable\" and finish on the results page filtered to Free Shipping.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "hdmi\\W*cables?",
+     "LH_FS": "^1$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-028",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_filter",
+   "goal": "Search eBay for \"tripod\" and finish on the results page filtered to New condition.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "tripods?",
+     "LH_ItemCondition": "(^|\\|)(3|1000)(\\||$)"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-029",
+   "site": "ebay",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_filter",
+   "goal": "Search eBay for \"wall clock\" and finish on the results page showing Auction listings only.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "wall\\W*clocks?",
+     "LH_Auction": "^1$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-030",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "goal": "Go to the eBay Sporting Goods category page, then open its Fishing category and finish there (category pages, not search results).",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1851047(/|$)",
+    "url": "https://www.ebay.com/b/Fishing-Equipment-Supplies/1492/bn_1851047",
+    "source": "Checked in a browser on 23 Nov 2026.",
+    "via": [
+     {
+      "label": "Sporting Goods",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "/bn_1865031(/|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-031",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "goal": "Go to the eBay Home & Garden category page, then open its Bedding category and finish there (category pages, not search results).",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1864382(/|$)",
+    "url": "https://www.ebay.com/b/Bedding/20444/bn_1864382",
+    "source": "Checked in a browser on 23 Nov 2026.",
+    "via": [
+     {
+      "label": "Home & Garden",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "/bn_1853126(/|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-032",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "goal": "Go to the eBay Cameras & Photo category page, then open its Digital Cameras category and finish there (category pages, not search results).",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_779(/|$)",
+    "url": "https://www.ebay.com/b/Digital-Cameras/31388/bn_779",
+    "source": "Checked in a browser on 23 Nov 2026.",
+    "via": [
+     {
+      "label": "Cameras & Photo",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "/bn_1865546(/|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-033",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "goal": "Go to the eBay Health & Beauty category page, then open its Fragrances category and finish there (category pages, not search results).",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1853074(/|$)",
+    "url": "https://www.ebay.com/b/Fragrances/180345/bn_1853074",
+    "source": "Checked in a browser on 23 Nov 2026.",
+    "via": [
+     {
+      "label": "Health & Beauty",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "/bn_1865479(/|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-034",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "goal": "Go to the eBay Toys & Hobbies category page, then open its Board Games category and finish there (category pages, not search results).",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "/bn_1914339(/|$)",
+    "url": "https://www.ebay.com/b/Board-Games/2550/bn_1914339",
+    "source": "Checked in a browser on 23 Nov 2026.",
+    "via": [
+     {
+      "label": "Toys & Hobbies",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "/bn_1865497(/|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-035",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "goal": "From eBay's Help & Contact page, open the \"Buying\" help topic, then open the \"Retracting a bid\" article from it.",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4013$"
+    },
+    "url": "https://www.ebay.com/help/buying/bidding/retracting-bid?id=4013",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id.",
+    "via": [
+     {
+      "label": "Buying help topic",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "^/help/buying/?$"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-036",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "goal": "From eBay's Help & Contact page, open the \"Buying\" help topic, then open the \"Your Watchlist\" article from it.",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4046$"
+    },
+    "url": "https://www.ebay.com/help/buying/search-tips/watchlist?id=4046",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id.",
+    "via": [
+     {
+      "label": "Buying help topic",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "^/help/buying/?$"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-037",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "goal": "From eBay's Help & Contact page, open the \"Account\" help topic, then open the \"Messages\" article from it.",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4194$"
+    },
+    "url": "https://www.ebay.com/help/account/messages/messages?id=4194",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id.",
+    "via": [
+     {
+      "label": "Account help topic",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "^/help/account/?$"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-038",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "goal": "From eBay's Help & Contact page, open the \"Account\" help topic, then open the \"Changing your username\" article from it.",
+   "expected_steps": "4-6",
+   "gold_page": {
+    "kind": "fixed",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/help/",
+    "params": {
+     "id": "^4198$"
+    },
+    "url": "https://www.ebay.com/help/account/changing-account-settings/changing-username?id=4198",
+    "source": "Checked in a browser on 23 Nov 2026. Keyed by the article id.",
+    "via": [
+     {
+      "label": "Account help topic",
+      "hosts": [
+       "www.ebay.com"
+      ],
+      "path": "^/help/account/?$"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-039",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"desk lamp\", then finish on the results page with the maximum price set to $30 and sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "desk\\W*lamps?",
+     "_udhi": {
+      "max": 30
+     },
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-040",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"headphones\", then finish on the results page filtered to New condition and sorted by \"Price + Shipping: highest first\".",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "headphones?",
+     "LH_ItemCondition": "(^|\\|)(3|1000)(\\||$)",
+     "_sop": "^16$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-041",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"coffee grinder\", then finish on the results page showing Buy It Now listings only and sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "coffee\\W*grinders?",
+     "LH_BIN": "^1$",
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-042",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"camping lantern\", then finish on the results page filtered to Free Shipping and with the maximum price set to $25.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "camping\\W*lanterns?",
+     "LH_FS": "^1$",
+     "_udhi": {
+      "max": 25
+     }
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-043",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"bike lock\", then finish on the results page with the minimum price set to $20 and sorted by \"Time: newly listed\".",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "bike\\W*locks?",
+     "_udlo": {
+      "min": 20
+     },
+     "_sop": "^10$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-044",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"board game\", then finish on the results page filtered to New condition and with the maximum price set to $40.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "board\\W*games?",
+     "LH_ItemCondition": "(^|\\|)(3|1000)(\\||$)",
+     "_udhi": {
+      "max": 40
+     }
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-045",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"laptop sleeve\", then finish on the results page filtered to Free Shipping and sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "laptop\\W*sleeves?",
+     "LH_FS": "^1$",
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-046",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2",
+   "goal": "Search eBay for \"flash drive\", then finish on the results page showing Buy It Now listings only and with the minimum price set to $15.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "flash\\W*drives?",
+     "LH_BIN": "^1$",
+     "_udlo": {
+      "min": 15
+     }
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-047",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "goal": "Search eBay for \"plant pot\", then finish on the results page filtered to New condition, with the maximum price set to $25 and sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "plant\\W*pots?",
+     "LH_ItemCondition": "(^|\\|)(3|1000)(\\||$)",
+     "_udhi": {
+      "max": 25
+     },
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-048",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "goal": "Search eBay for \"sunglasses\", then finish on the results page filtered to Free Shipping, showing Buy It Now listings only and sorted by \"Price + Shipping: highest first\".",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "sunglasses?",
+     "LH_FS": "^1$",
+     "LH_BIN": "^1$",
+     "_sop": "^16$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-049",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "goal": "Search eBay for \"french press\", then finish on the results page filtered to New condition, with the minimum price set to $20 and sorted by \"Price + Shipping: lowest first\".",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "french\\W*press?",
+     "LH_ItemCondition": "(^|\\|)(3|1000)(\\||$)",
+     "_udlo": {
+      "min": 20
+     },
+     "_sop": "^15$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "e-050",
+   "site": "ebay",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "goal": "Search eBay for \"dumbbells\", then finish on the results page showing Buy It Now listings only, with the maximum price set to $60 and sorted by \"Time: newly listed\".",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "hosts": [
+     "www.ebay.com"
+    ],
+    "path": "^/sch/i\\.html$",
+    "params": {
+     "_nkw": "dumbbells?",
+     "LH_BIN": "^1$",
+     "_udhi": {
+      "max": 60
+     },
+     "_sop": "^10$"
+    },
+    "source": "Pattern: live results change, so any eBay results page with this search term and these settings counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "kind": "paraphrase",
+ "started_at": "2026-11-24T14:24:34-05:00",
+ "memory_snapshot_of": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/redesign_memory/tasks.sqlite3",
+ "tasks": [
+  {
+   "id": "v3-013-p01",
+   "goal": "Go to the notification preferences page.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p02",
+   "goal": "Open the notification preferences page on Amazon. Do not change any settings.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p03",
+   "goal": "Navigate to your Amazon notification preferences. Don't change anything.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p04",
+   "goal": "Take me to the Notification Preferences page for this account.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p05",
+   "goal": "Find the notification preferences page and stop there without changing anything.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p06",
+   "goal": "Open my notification preferences.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p07",
+   "goal": "Go to the page for notification preferences. Leave every setting as it is.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p08",
+   "goal": "Visit the Notification Preferences page. Do not modify any setting, list, order or address.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p09",
+   "goal": "I want to see my notification preferences on Amazon. Open that page.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p10",
+   "goal": "Show me the Amazon notification preferences page, but don't change anything.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p11",
+   "goal": "Get to the notification preferences page from the Amazon home page.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p12",
+   "goal": "Head to the notification preferences page and finish there.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p13",
+   "goal": "Bring up the notification preferences page for my Amazon account.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p14",
+   "goal": "Navigate to Notification Preferences. Do not change any preference.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p15",
+   "goal": "Go to the notification settings preferences page. Make no changes.",
+   "group": "close rewording"
+  },
+  {
+   "id": "v3-013-p16",
+   "goal": "Go to the page where I choose which notifications Amazon sends me.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p17",
+   "goal": "Open the page for managing the alerts and messages Amazon sends to this account.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p18",
+   "goal": "Find where I can control Amazon's notifications about my account and shipping, and open that page.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p19",
+   "goal": "Open my communication preferences on Amazon. Do not change anything.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p20",
+   "goal": "Go to the communication preferences page for this account.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p21",
+   "goal": "Take me to the settings that control which messages Amazon sends me about orders and shipping.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p22",
+   "goal": "Open the page where Amazon lets me manage account and shipping notifications.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p23",
+   "goal": "Go to the page where I can turn Amazon notifications on or off, but don't change any of them.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p24",
+   "goal": "Find the page that controls the notifications Amazon sends about deliveries and deals. Open it without changing anything.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p25",
+   "goal": "Navigate to the page for managing which updates Amazon sends me.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p26",
+   "goal": "Open the account page for my messaging and notification choices. Don't change any setting.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p27",
+   "goal": "Go to where I set my Amazon notification options.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p28",
+   "goal": "Find the page for deciding how Amazon notifies me about account and shipping events.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p29",
+   "goal": "Open the page where my Amazon alert preferences are managed.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p30",
+   "goal": "Take me to the page for choosing Amazon's account and shipping notifications and its deals notifications.",
+   "group": "different words"
+  },
+  {
+   "id": "v3-013-p31",
+   "goal": "Where do I change what notifications Amazon sends me? Go to that page, but don't change anything.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p32",
+   "goal": "can you open my amazon notification preferences",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p33",
+   "goal": "I keep getting Amazon notifications. Open the page where I'd manage them, without changing any setting.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p34",
+   "goal": "Notification preferences page, please. Don't touch any settings.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p35",
+   "goal": "How do I get to my notification preferences? Go there.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p36",
+   "goal": "Open notification prefs for my account.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p37",
+   "goal": "Pull up the page with my Amazon notification settings.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p38",
+   "goal": "I just want to look at my notification preferences; open the page and change nothing.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p39",
+   "goal": "Please navigate to the notifications preferences page in my account.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p40",
+   "goal": "Go to my account's notification preference page.",
+   "group": "casual or question"
+  },
+  {
+   "id": "v3-013-p41",
+   "goal": "From the Amazon home page, go to the notification preferences page. Do not change any setting, list, order or address.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p42",
+   "goal": "Starting on the Amazon home page, open the notification preferences page and finish there without changing anything.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p43",
+   "goal": "Using the account menu, go to the notification preferences page. Do not change any setting.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p44",
+   "goal": "Go to the notification preferences page (the page listing account and shipping notifications). Do not change anything.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p45",
+   "goal": "Open the Notification Preferences page that shows the \"Account and shipping\" and \"Deals and recommendations\" sections. Change nothing.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p46",
+   "goal": "I'm reviewing my account settings: go to the notification preferences page and stop. Don't change any setting, list, order or address.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p47",
+   "goal": "Find and open the notification preferences page for this Amazon account; do not edit, save or turn off anything.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p48",
+   "goal": "Go to the page where this account's notification preferences are listed, and finish on that page.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p49",
+   "goal": "Navigate to the notification preferences page. Do not change any setting, list, order or address, and do not sign out.",
+   "group": "longer or with context"
+  },
+  {
+   "id": "v3-013-p50",
+   "goal": "Locate the notification preferences page in Your Account and open it. Leave all settings unchanged.",
+   "group": "longer or with context"
+  }
+ ],
+ "title": "Reworded task: paraphrases_v3-013.json",
+ "profile": "pilot-new-account-nomem",
+ "max_actions": 40,
+ "max_actions_memory_off": 40,
+ "learn": false,
+ "runs": 100,
+ "runs_by_condition": {
+  "on": 50,
+  "off": 50
+ }
+}

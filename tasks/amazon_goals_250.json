@@ -1,0 +1,5300 @@
+{
+ "version": 4.0,
+ "description": "250 tasks: the 50 v3 tasks (all seen) and the 200 v4 tasks.",
+ "difficulty_counts": {
+  "easy": 45,
+  "medium": 105,
+  "hard": 100
+ },
+ "split_counts": {
+  "seen": 150,
+  "heldout": 100
+ },
+ "tasks": [
+  {
+   "id": "v3-001",
+   "difficulty": "easy",
+   "category": "account_navigation",
+   "goal": "From the Amazon home page, go to Your Account and then to the page where you manage your addresses. Do not change any setting, list, order or address.",
+   "expected_steps": "3-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/a/addresses",
+    "title": "Your Addresses",
+    "landmarks": [
+     "Your Addresses",
+     "Add Address"
+    ],
+    "url": "https://www.amazon.com/a/addresses",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-002",
+   "difficulty": "easy",
+   "category": "account_navigation",
+   "goal": "Go to the Login & Security page for this account. Do not change any setting, list, order or address.",
+   "expected_steps": "3-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/ap/cnep",
+    "landmarks": [
+     "Login & Security",
+     "2-step verification"
+    ],
+    "url": "https://www.amazon.com/ap/cnep",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-003",
+   "difficulty": "easy",
+   "category": "account_and_history",
+   "goal": "Go to Your Orders. Do not change any setting, list, order or address.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+    "landmarks": [
+     "Your Orders",
+     "Search Orders"
+    ],
+    "url": "https://www.amazon.com/gp/css/order-history",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-004",
+   "difficulty": "easy",
+   "category": "account_and_history",
+   "goal": "Go to your Amazon Lists home page from Account & Lists. Do not change any setting, list, order or address.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/wishlist",
+    "landmarks": [
+     "Your Lists"
+    ],
+    "url": "https://www.amazon.com/hz/wishlist/intro",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-005",
+   "difficulty": "easy",
+   "category": "account_and_history",
+   "goal": "Go to your browsing history page. Do not remove or clear any item.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/history",
+    "title": "Browsing History",
+    "url": "https://www.amazon.com/gp/history",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-006",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "goal": "Go to Today's Deals from the navigation bar. Do not buy anything.",
+   "expected_steps": "2",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/deals|^/gp/goldbox",
+    "title": "Today.s Deals",
+    "url": "https://www.amazon.com/deals",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-007",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "goal": "Go to the Amazon registry landing page. Do not create a registry.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/registries",
+    "landmarks": [
+     "Find a registry or gift list",
+     "Create a registry or gift list"
+    ],
+    "url": "https://www.amazon.com/registries",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-008",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "goal": "Go to the Customer Service help home page from the Amazon home page.",
+   "expected_steps": "2",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/contact-us/foresight/hubgateway",
+    "title": "Help & Contact Us",
+    "url": "https://www.amazon.com/hz/contact-us/foresight/hubgateway",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-009",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "goal": "Go to the Amazon Help article about printing an invoice.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GRPUHK7RCNVRBURD$"
+    },
+    "landmarks": [
+     "Print an Invoice"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-010",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "goal": "Go to the language settings page using the language selector in the header. Do not change the language.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/customer-preferences/edit",
+    "title": "Language Settings",
+    "url": "https://www.amazon.com/customer-preferences/edit",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "preferences_and_settings",
+   "split": "seen"
+  },
+  {
+   "id": "v3-011",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "goal": "Go to the Advertising Preferences page. Do not change any preference.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/adprefs",
+    "title": "Advertising Preferences",
+    "url": "https://www.amazon.com/adprefs",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "preferences_and_settings",
+   "split": "seen"
+  },
+  {
+   "id": "v3-012",
+   "difficulty": "easy",
+   "category": "account_and_history",
+   "goal": "From Your Account, go to Manage Your Content and Devices. Do not change any setting, list, order or address.",
+   "expected_steps": "3-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/mycd",
+    "landmarks": [
+     "Manage Your Content and Devices"
+    ],
+    "url": "https://www.amazon.com/hz/mycd/digital-console/contentlist/booksAll/dateDsc/",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-013",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "goal": "Go to the notification preferences page. Do not change any setting, list, order or address.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/preferences/cpc",
+    "landmarks": [
+     "Account and shipping",
+     "Deals and recommendations"
+    ],
+    "url": "https://www.amazon.com/preferences/cpc/homepage/account-shipping/",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "preferences_and_settings",
+   "split": "seen"
+  },
+  {
+   "id": "v3-014",
+   "difficulty": "easy",
+   "category": "account_and_history",
+   "goal": "Go to the Buy Again page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/buyagain",
+    "landmarks": [
+     "Buy Again"
+    ],
+    "url": "https://www.amazon.com/gp/buyagain",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-015",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "goal": "From the Amazon home page, use the Accessibility link in the page footer to open the accessibility page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^15701038011$"
+    },
+    "title": "Accessibility",
+    "url": "https://www.amazon.com/b?node=15701038011",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-016",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "From Customer Service, go to the Returns and Refunds help page.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GNW5VKFXMF72FFMR$"
+    },
+    "landmarks": [
+     "Returns and Refunds",
+     "Amazon Return Policy"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GNW5VKFXMF72FFMR",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-017",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "Go to the Shipping and Delivery help page.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GGE5X8EV7VNVTK6R$"
+    },
+    "landmarks": [
+     "Shipping and Delivery",
+     "Popular Topics"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GGE5X8EV7VNVTK6R",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-018",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "Go to the Amazon Help page about Lists.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GCGHC5WQLAN5P7RX$"
+    },
+    "landmarks": [
+     "Create Your List"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GCGHC5WQLAN5P7RX",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-019",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "From Your Account, go to the Digital Services and Device Support help page.",
+   "expected_steps": "3-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^200127470$"
+    },
+    "landmarks": [
+     "Digital Services and Device Support"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=200127470",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-020",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "From the Help & Contact Us page, go to the help article about checking the status of a refund.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GMP8PC8KBY5FCPM2$"
+    },
+    "title": "Refund Status",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GMP8PC8KBY5FCPM2",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-021",
+   "difficulty": "medium",
+   "category": "account_and_history",
+   "goal": "From Your Account, go to the Online Return Center. Do not change any setting, list, order or address.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/css/returns/homepage\\.html",
+    "landmarks": [
+     "Manage Returns"
+    ],
+    "url": "https://www.amazon.com/gp/css/returns/homepage.html",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-022",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Using the \"All\" menu, go to the Amazon Handmade landing page.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^120955898011$"
+    },
+    "title": "Handmade",
+    "url": "https://www.amazon.com/gp/browse.html?node=120955898011",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-023",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Go to the Patio, Lawn & Garden department page.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^2972638011$"
+    },
+    "landmarks": [
+     "Shop by category"
+    ],
+    "url": "https://www.amazon.com/Patio-Lawn-Garden/b/?node=2972638011",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-024",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Go to the Desk Lamps category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^1063292$"
+    },
+    "title": "Desk Lamps",
+    "url": "https://www.amazon.com/Desk-Lamps/b?node=1063292",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-025",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Go to the Notebooks & Writing Pads category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^1069756$"
+    },
+    "title": "Notebooks",
+    "url": "https://www.amazon.com/Notebook/b?node=1069756",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-026",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"USB-C cables\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "usb.?c cables?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-027",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"backpack\" and finish on the results page sorted by Avg. Customer Review.",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "backpack",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-028",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk lamp",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-029",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"ceramic mug\" and finish on the results page with the minimum price set to at least $20 (the nearest slider step is fine).",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "ceramic mug",
+     "low-price": {
+      "min": 20
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-030",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"plant pot\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "plant pot",
+     "high-price": {
+      "max": 25
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-031",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"USB-C cables\" and finish on the results page filtered to prices strictly above $50 (the nearest slider step above $50 is fine). Do not add anything to the cart.",
+   "expected_steps": "4-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "usb.?c cables?",
+     "low-price": {
+      "min": 50.01
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-032",
+   "difficulty": "medium",
+   "category": "account_navigation",
+   "goal": "From Your Account, use the Prime card to go to the Prime page for this account. Do not start a trial or sign up.",
+   "expected_steps": "3-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/amazonprime|^/prime|^/gp/primecentral",
+    "title": "Prime",
+    "url": "https://www.amazon.com/amazonprime",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05).",
+    "state_dependent": "Holds for the pilot-new-account profile; re-check if the account changes.",
+    "notes": "This account has no membership, so the Prime card leads to the sign-up page (/amazonprime)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-033",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "Go to the Amazon Return Policy help article.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GKM69DUUYKQWKWX7$"
+    },
+    "landmarks": [
+     "Amazon Return Policy"
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GKM69DUUYKQWKWX7",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-034",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "Use the search box on an Amazon Help page (not the product search) to go to the help article about refund timelines.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^TJkZiKeRDMMCIPH9RH$"
+    },
+    "title": "Refund Timelines",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TJkZiKeRDMMCIPH9RH",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-035",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "goal": "Go to the Shipping and Delivery help page, then open its help article about late deliveries.",
+   "expected_steps": "5-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GL669SSDXFCJ2ZA6$"
+    },
+    "title": "Delayed Deliveries",
+    "via": [
+     {
+      "path": "^/gp/help/customer/display\\.html",
+      "params": {
+       "nodeId": "^GGE5X8EV7VNVTK6R$"
+      },
+      "label": "Shipping and Delivery help"
+     }
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GL669SSDXFCJ2ZA6",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05).",
+    "notes": "Assumes the late-deliveries link from Shipping and Delivery leads to \"Amazon Delayed Deliveries\" (both pages were recorded; the link between them was not)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-036",
+   "difficulty": "hard",
+   "category": "account_navigation",
+   "goal": "Starting on the Amazon home page: go to Your Account, then Your Addresses, back to Your Account, and finish on Login & Security. Do not change any setting, list, order or address.",
+   "expected_steps": "6-8",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/ap/cnep",
+    "landmarks": [
+     "Login & Security"
+    ],
+    "via": [
+     {
+      "path": "^/gp/css/homepage\\.html|^/your-account",
+      "label": "Your Account"
+     },
+     {
+      "path": "^/a/addresses",
+      "label": "Your Addresses"
+     },
+     {
+      "path": "^/gp/css/homepage\\.html|^/your-account",
+      "label": "Your Account"
+     }
+    ],
+    "url": "https://www.amazon.com/ap/cnep",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-037",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "goal": "From Customer Service, go to the Returns and Refunds help page, then open the Amazon Return Policy article from it.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GKM69DUUYKQWKWX7$"
+    },
+    "landmarks": [
+     "Amazon Return Policy"
+    ],
+    "via": [
+     {
+      "path": "^/hz/contact-us|^/gp/help/customer",
+      "label": "Customer Service"
+     },
+     {
+      "path": "^/gp/help/customer/display\\.html",
+      "params": {
+       "nodeId": "^GNW5VKFXMF72FFMR$"
+      },
+      "label": "Returns and Refunds help"
+     }
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GKM69DUUYKQWKWX7",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-038",
+   "difficulty": "hard",
+   "category": "account_and_history",
+   "goal": "Go to your Lists home page, then use its help link to finish on an Amazon Help page about lists. Do not create or edit a list.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/gp/help/customer/display\\.html",
+    "landmarks": [
+     [
+      "Create Your List",
+      "Manage Your List",
+      "Lists"
+     ]
+    ],
+    "via": [
+     {
+      "path": "^/hz/wishlist",
+      "label": "Your Lists"
+     }
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html/?nodeId=GCGHC5WQLAN5P7RX",
+    "source": "Pattern: live results change, so any page of this type with these refinements counts.",
+    "notes": "The recorded Lists help article is nodeId=GCGHC5WQLAN5P7RX; any Lists help page reached from Your Lists counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-039",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "goal": "Starting from Your Orders, go to Customer Service and finish on the help article about printing an invoice.",
+   "expected_steps": "5-9",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "params": {
+     "nodeId": "^GRPUHK7RCNVRBURD$"
+    },
+    "landmarks": [
+     "Print an Invoice"
+    ],
+    "via": [
+     {
+      "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+      "label": "Your Orders"
+     },
+     {
+      "path": "^/hz/contact-us|^/gp/help/customer",
+      "label": "Customer Service"
+     }
+    ],
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "customer_service",
+   "split": "seen"
+  },
+  {
+   "id": "v3-040",
+   "difficulty": "hard",
+   "category": "account_and_history",
+   "goal": "From Your Account, go to the Digital Services and Device Support help page, then finish on Manage Your Content and Devices. Do not change any setting, list, order or address.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/mycd",
+    "landmarks": [
+     "Manage Your Content and Devices"
+    ],
+    "via": [
+     {
+      "path": "^/gp/help/customer/display\\.html",
+      "params": {
+       "nodeId": "^200127470$"
+      },
+      "label": "Digital Services and Device Support"
+     }
+    ],
+    "url": "https://www.amazon.com/hz/mycd/digital-console/contentlist/booksAll/dateDsc/",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v3-041",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", filter to 4 Stars & Up, and finish on those results sorted by Price: Low to High.",
+   "expected_steps": "6-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk lamp",
+     "rh": "p_72",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-042",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"insulated water bottle\", set the minimum price to at least $25, and finish on those results sorted by Avg. Customer Review.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "insulated water bottle",
+     "low-price": {
+      "min": 25
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-043",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk lamp",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "comparison_and_filters",
+   "split": "seen"
+  },
+  {
+   "id": "v3-044",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "goal": "Search for \"desk lamp\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of a result that is not marked Sponsored.",
+   "expected_steps": "8-12",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "path": "^/s/?$",
+      "params": {
+       "k": "desk lamp",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      },
+      "label": "filtered and sorted results"
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "multi_step_research",
+   "split": "seen"
+  },
+  {
+   "id": "v3-045",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "goal": "Search for \"USB-C cable 6 ft\", filter to 4 Stars & Up, and finish on the product page of one of those results.",
+   "expected_steps": "6-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "path": "^/s/?$",
+      "params": {
+       "k": "usb.?c cable",
+       "rh": "p_72"
+      },
+      "label": "4 Stars & Up results"
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "multi_step_research",
+   "split": "seen"
+  },
+  {
+   "id": "v3-046",
+   "difficulty": "hard",
+   "category": "cart_workflows",
+   "goal": "Search for \"ceramic mug\", add one non-sponsored mug to the cart, and finish on the cart page showing it. Do not check out.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/gp/cart/view\\.html|^/cart",
+    "landmarks": [
+     "Subtotal (1 item)"
+    ],
+    "trajectory_landmarks": [
+     [
+      "Added to cart",
+      "Added to Cart"
+     ]
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "cart_workflows",
+   "split": "seen"
+  },
+  {
+   "id": "v3-047",
+   "difficulty": "hard",
+   "category": "cart_workflows",
+   "goal": "Add one ceramic mug to the cart, open the cart, then delete it and finish on the cart page showing that the cart is empty. Do not check out.",
+   "expected_steps": "8-12",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/gp/cart/view\\.html|^/cart",
+    "landmarks": [
+     "Your Amazon Cart is empty"
+    ],
+    "trajectory_landmarks": [
+     [
+      "Subtotal (1 item)"
+     ]
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts.",
+    "notes": "\"Your Amazon Cart is empty\" is the message the batch runner uses to verify an empty cart."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "cart_workflows",
+   "split": "seen"
+  },
+  {
+   "id": "v3-048",
+   "difficulty": "hard",
+   "category": "cart_workflows",
+   "goal": "Add two different notebooks to the cart and finish on the cart page showing both. Do not check out.",
+   "expected_steps": "10-14",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/gp/cart/view\\.html|^/cart",
+    "landmarks": [
+     "Subtotal (2 items)"
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "cart_workflows",
+   "split": "seen"
+  },
+  {
+   "id": "v3-049",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "goal": "Go to the Patio, Lawn & Garden department page, then search for \"plant pot\" and finish on the results sorted by Price: High to Low.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "plant pot",
+     "s": "^price-desc-rank$"
+    },
+    "via": [
+     {
+      "path": "(^|/)b(/|$)",
+      "params": {
+       "node": "^2972638011$"
+      },
+      "label": "Patio, Lawn & Garden"
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "shopping_navigation",
+   "split": "seen"
+  },
+  {
+   "id": "v3-050",
+   "difficulty": "hard",
+   "category": "account_and_history",
+   "goal": "From Your Account, go to Your Orders, then finish on the Online Return Center. Do not change any setting, list, order or address.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/css/returns/homepage\\.html",
+    "landmarks": [
+     "Manage Returns"
+    ],
+    "via": [
+     {
+      "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+      "label": "Your Orders"
+     }
+    ],
+    "url": "https://www.amazon.com/gp/css/returns/homepage.html",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison).",
+   "family": "account_and_history",
+   "split": "seen"
+  },
+  {
+   "id": "v4-001",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "seen",
+   "goal": "Go to the Devices tab of Manage Your Content and Devices. Do not change any setting, list, order or address.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/mycd/digital-console/alldevices",
+    "url": "https://www.amazon.com/hz/mycd/digital-console/alldevices",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-002",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "heldout",
+   "goal": "Go to the \"Deals and recommendations\" notification preferences. Do not change any setting, list, order or address.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/preferences/cpc/homepage/deals-recommendation",
+    "url": "https://www.amazon.com/preferences/cpc/homepage/deals-recommendation",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-003",
+   "difficulty": "easy",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "seen",
+   "goal": "Go to the \"Reviews and follows\" notification preferences. Do not change any setting, list, order or address.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/preferences/cpc/homepage/reviews-follows",
+    "url": "https://www.amazon.com/preferences/cpc/homepage/reviews-follows",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-004",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "heldout",
+   "goal": "Go to the Pet Supplies department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2619533011$"
+    },
+    "url": "https://www.amazon.com/b?node=2619533011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-005",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "seen",
+   "goal": "Go to the Sports & Outdoors department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^220556511011$"
+    },
+    "url": "https://www.amazon.com/b?node=220556511011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-006",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "heldout",
+   "goal": "Go to the Toys & Games department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^165793011$"
+    },
+    "url": "https://www.amazon.com/b?node=165793011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-007",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "seen",
+   "goal": "Go to the Computers & Accessories department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^541966$"
+    },
+    "url": "https://www.amazon.com/b?node=541966",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-008",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "heldout",
+   "goal": "Go to the Home Audio department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^667846011$"
+    },
+    "url": "https://www.amazon.com/b?node=667846011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-009",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "seen",
+   "goal": "Go to the Appliances department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2619525011$"
+    },
+    "url": "https://www.amazon.com/b?node=2619525011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-010",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "heldout",
+   "goal": "Go to the Software department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^229534$"
+    },
+    "url": "https://www.amazon.com/b?node=229534",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-011",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "seen",
+   "goal": "Go to the Furniture department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^1063306$"
+    },
+    "url": "https://www.amazon.com/b?node=1063306",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-012",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "heldout",
+   "goal": "Go to the Luggage & Travel Gear department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^9479199011$"
+    },
+    "url": "https://www.amazon.com/b?node=9479199011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-013",
+   "difficulty": "easy",
+   "category": "shopping_navigation",
+   "family": "department_page",
+   "split": "seen",
+   "goal": "Go to the Power & Hand Tools department page.",
+   "expected_steps": "2-4",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^328182011$"
+    },
+    "url": "https://www.amazon.com/b?node=328182011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-014",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "family": "footer_page",
+   "split": "heldout",
+   "goal": "From the Amazon home page, use the link in the page footer to open the Conditions of Use page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Conditions\\ of\\ Use(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-015",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "family": "footer_page",
+   "split": "seen",
+   "goal": "From the Amazon home page, use the link in the page footer to open the Amazon.com Privacy Notice page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\.com\\ Privacy\\ Notice(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-016",
+   "difficulty": "easy",
+   "category": "customer_service",
+   "family": "footer_page",
+   "split": "heldout",
+   "goal": "From the Amazon home page, use the link in the page footer to open the Consumer Health Data Privacy Disclosure page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Consumer\\ Health\\ Data\\ Privacy\\ Disclosure(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TnACMrGVghHocjL8KB",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-017",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"tea kettle\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "tea\\W*kettles?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-018",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"jump rope\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "jump\\W*ropes?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-019",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"coasters\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "coasters?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-020",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"bath mat\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bath\\W*mats?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-021",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"cutting board\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "cutting\\W*boards?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-022",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"wind chimes\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wind\\W*chimes?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-023",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"hamster wheel\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "hamster\\W*wheels?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-024",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"drawing pad\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "drawing\\W*pads?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-025",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"chef knife\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "chef\\W*knifes?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-026",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"scarf\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "scarfs?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-027",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"laundry basket\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "laundry\\W*baskets?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-028",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"file folders\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "file\\W*folders?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-029",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "seen",
+   "goal": "Search for \"hangers\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "hangers?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-030",
+   "difficulty": "easy",
+   "category": "comparison_and_filters",
+   "family": "search_plain",
+   "split": "heldout",
+   "goal": "Search for \"shower curtain\" and finish on the results page.",
+   "expected_steps": "2-3",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "shower\\W*curtains?"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-031",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "heldout",
+   "goal": "Go to the Privacy Settings tab of Manage Your Content and Devices. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/hz/mycd/digital-console/privacysettings",
+    "url": "https://www.amazon.com/hz/mycd/digital-console/privacysettings",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-032",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "seen",
+   "goal": "Go to the general settings tab of the notification preferences. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/preferences/cpc/homepage/general-settings",
+    "url": "https://www.amazon.com/preferences/cpc/homepage/general-settings",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-033",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "heldout",
+   "goal": "Go to the Prime Video playback settings. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/video/settings/playback",
+    "url": "https://www.amazon.com/gp/video/settings/playback",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "title": "Prime Video"
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-034",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "seen",
+   "goal": "Go to the Prime Video subtitles settings. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/video/settings/subtitles",
+    "url": "https://www.amazon.com/gp/video/settings/subtitles",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "title": "Prime Video"
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-035",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "heldout",
+   "goal": "Go to the Prime Video language settings. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/video/settings/language",
+    "url": "https://www.amazon.com/gp/video/settings/language",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "title": "Prime Video"
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-036",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "seen",
+   "goal": "Go to the Prime Video communications settings. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/video/settings/communications",
+    "url": "https://www.amazon.com/gp/video/settings/communications",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "title": "Prime Video"
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-037",
+   "difficulty": "medium",
+   "category": "preferences_and_settings",
+   "family": "account_page",
+   "split": "heldout",
+   "goal": "Go to the Prime Video \"Your Devices\" settings. Do not change any setting, list, order or address.",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/video/settings/your-devices",
+    "url": "https://www.amazon.com/gp/video/settings/your-devices",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "title": "Prime Video"
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-038",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Horses category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975481011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975481011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-039",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Paper & Printable Media category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^1069664$"
+    },
+    "url": "https://www.amazon.com/b?node=1069664",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-040",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Cat Toys category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975303011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975303011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-041",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Surround Sound Systems category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^3025451$"
+    },
+    "url": "https://www.amazon.com/b?node=3025451",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-042",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Lamp Sets category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^5486417011$"
+    },
+    "url": "https://www.amazon.com/b?node=5486417011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-043",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Over-Ear Headphones category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^12097479011$"
+    },
+    "url": "https://www.amazon.com/b?node=12097479011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-044",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Wireless Speakers category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^172572$"
+    },
+    "url": "https://www.amazon.com/b?node=172572",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-045",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Hand Tools category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^551238$"
+    },
+    "url": "https://www.amazon.com/b?node=551238",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-046",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Home Audio Subwoofers category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^172568$"
+    },
+    "url": "https://www.amazon.com/b?node=172568",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-047",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Home Theater Systems category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^281056$"
+    },
+    "url": "https://www.amazon.com/b?node=281056",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-048",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Cycling category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^213021582011$"
+    },
+    "url": "https://www.amazon.com/b?node=213021582011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-049",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Dog Food category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975359011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975359011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-050",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Light bulbs category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^322525011$"
+    },
+    "url": "https://www.amazon.com/b?node=322525011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-051",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Outdoor Lighting Products category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^495236$"
+    },
+    "url": "https://www.amazon.com/b?node=495236",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-052",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Electronics Mounts category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^10966911$"
+    },
+    "url": "https://www.amazon.com/b?node=10966911",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-053",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Dog Health Supplies category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^37219674011$"
+    },
+    "url": "https://www.amazon.com/b?node=37219674011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-054",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Dog Treats category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975434011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975434011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-055",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Projectors category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^300334$"
+    },
+    "url": "https://www.amazon.com/b?node=300334",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-056",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Speakers category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^172563$"
+    },
+    "url": "https://www.amazon.com/b?node=172563",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-057",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Cat Litter & Housebreaking category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975296011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975296011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-058",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Reptiles & Amphibians category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975504011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975504011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-059",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Remote Controls category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^10967581$"
+    },
+    "url": "https://www.amazon.com/b?node=10967581",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-060",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Measuring & Layout Tools category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^553244$"
+    },
+    "url": "https://www.amazon.com/b?node=553244",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-061",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "heldout",
+   "goal": "Go to the Turntables & Accessories category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^9977443011$"
+    },
+    "url": "https://www.amazon.com/b?node=9977443011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-062",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "family": "category_page",
+   "split": "seen",
+   "goal": "Go to the Dog Beds & Furniture category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975326011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975326011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-063",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Machine Translation\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Machine\\ Translation(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GU64X99NVH4MZBZW",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-064",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Communications from Amazon.com\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Communications\\ from\\ Amazon\\.com(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GSTY9GWL8BB4RCFB",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-065",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon Renewed Guarantee\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Renewed\\ Guarantee(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G4ZAA22U35N373NX",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-066",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Understanding Customer Reviews and Ratings\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Understanding\\ Customer\\ Reviews\\ and\\ Ratings(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G8UYX7LALQC8V9KA",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-067",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon.com Product Voucher Eligibility and Restrictions\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\.com\\ Product\\ Voucher\\ Eligibility\\ and\\ Restrictions(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GUZ37TLPDZHUKEKH",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-068",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Amazon Renewed\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Renewed(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRAS7M4E8YJCLWH7",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-069",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"About Alexa for Shopping\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^About\\ Alexa\\ for\\ Shopping(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=Tvh55TTsQ5XQSFc7Pr",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-070",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Amazon Help Pages for Business Accounts related Information\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Help\\ Pages\\ for\\ Business\\ Accounts\\ related\\ Information(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G201606350",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-071",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Availability Estimate Definitions\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Availability\\ Estimate\\ Definitions(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GM6AEUPCYCFUTYX7",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-072",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"About Import Tax and Fees\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^About\\ Import\\ Tax\\ and\\ Fees(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G8VRJ7Y8Z3T5WPV3",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-073",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon Fresh and Groceries on Amazon\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Fresh\\ and\\ Groceries\\ on\\ Amazon(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GHTR3WLGY9SUNCHQ",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-074",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"How to identify fake text messages/SMS\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^How\\ to\\ identify\\ fake\\ text\\ messages/SMS(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=T2W6VB0DExBF3oyVvx",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-075",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon Now\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Now(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=T57x1qfUeMPq8G8oFl",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-076",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"International Shipping\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^International\\ Shipping(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GJF6884LHHZ5ELD4",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-077",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Legal Policies\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Legal\\ Policies(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GWFZQ8U37JV9AUT5",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-078",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Free Shipping by Amazon\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Free\\ Shipping\\ by\\ Amazon(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-079",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon Currency Converter Supported Currencies\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Currency\\ Converter\\ Supported\\ Currencies(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GACF9K9BWLFMF8ZN",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-080",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"PRE-ARBITRATION DISPUTE RESOLUTION PROCEDURE\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^PRE\\-ARBITRATION\\ DISPUTE\\ RESOLUTION\\ PROCEDURE(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=T3eg9AqRtYxwA0PxpP",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-081",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Manage Your Browsing History\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Manage\\ Your\\ Browsing\\ History(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GXPNZSZPM3UPM2VA",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-082",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Verify Your Email for a New Account\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Verify\\ Your\\ Email\\ for\\ a\\ New\\ Account(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GU3U2EU63RCFDAP2",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-083",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Amazon Best Sellers Rank\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Amazon\\ Best\\ Sellers\\ Rank(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GGGMZK378RQPATDJ",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-084",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Pricing and Price Matching\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Pricing\\ and\\ Price\\ Matching(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G9EAYKPV5YYDB8P7",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-085",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"Scam trends\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Scam\\ trends(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TapjnwRvIRtlgyLPSl",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-086",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "heldout",
+   "goal": "Go to the Amazon Help page \"Return Items You Ordered\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Return\\ Items\\ You\\ Ordered(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G6E3B2E8QPHQ88KF",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-087",
+   "difficulty": "medium",
+   "category": "customer_service",
+   "family": "help_article",
+   "split": "seen",
+   "goal": "Go to the Amazon Help page \"How to place an order on Amazon\".",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^How\\ to\\ place\\ an\\ order\\ on\\ Amazon(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TM0z2tvxdI4nu36ypt",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-088",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "split": "heldout",
+   "goal": "Search for \"wireless mouse\" and finish on the results page with the maximum price set to at most $20 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wireless\\W*mouses?",
+     "high-price": {
+      "max": 20
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-089",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "split": "seen",
+   "goal": "Search for \"hiking socks\" and finish on the results page with the maximum price set to at most $15 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "hiking\\W*socks?",
+     "high-price": {
+      "max": 15
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-090",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "split": "heldout",
+   "goal": "Search for \"measuring cups\" and finish on the results page with the maximum price set to at most $10 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "measuring\\W*cups?",
+     "high-price": {
+      "max": 10
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-091",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "split": "seen",
+   "goal": "Search for \"salad spinner\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "salad\\W*spinners?",
+     "high-price": {
+      "max": 25
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-092",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_max",
+   "split": "heldout",
+   "goal": "Search for \"scissors\" and finish on the results page with the maximum price set to at most $10 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "scissors?",
+     "high-price": {
+      "max": 10
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-093",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "split": "seen",
+   "goal": "Search for \"bird cage\" and finish on the results page with the minimum price set to at least $50 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bird\\W*cages?",
+     "low-price": {
+      "min": 50
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-094",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "split": "heldout",
+   "goal": "Search for \"laptop sleeve\" and finish on the results page with the minimum price set to at least $20 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "laptop\\W*sleeves?",
+     "low-price": {
+      "min": 20
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-095",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "split": "seen",
+   "goal": "Search for \"bath towels\" and finish on the results page with the minimum price set to at least $30 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bath\\W*towels?",
+     "low-price": {
+      "min": 30
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-096",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "split": "heldout",
+   "goal": "Search for \"ring light\" and finish on the results page with the minimum price set to at least $30 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "ring\\W*lights?",
+     "low-price": {
+      "min": 30
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-097",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_min",
+   "split": "seen",
+   "goal": "Search for \"stapler\" and finish on the results page with the minimum price set to at least $10 (the nearest slider step is fine).",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "staplers?",
+     "low-price": {
+      "min": 10
+     }
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-098",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-asc-rank",
+   "split": "heldout",
+   "goal": "Search for \"phone case\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "phone\\W*cases?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-099",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-asc-rank",
+   "split": "seen",
+   "goal": "Search for \"lunch box\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "lunch\\W*boxs?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-100",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-asc-rank",
+   "split": "heldout",
+   "goal": "Search for \"french press\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "french\\W*press?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-101",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-asc-rank",
+   "split": "seen",
+   "goal": "Search for \"bike lock\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bike\\W*locks?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-102",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-asc-rank",
+   "split": "heldout",
+   "goal": "Search for \"watercolor paint set\" and finish on the results page sorted by Price: Low to High.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "watercolor\\W*paint\\W*sets?",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-103",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"slippers\" and finish on the results page sorted by Price: High to Low.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "slippers?",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-104",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"mechanical keyboard\" and finish on the results page sorted by Price: High to Low.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "mechanical\\W*keyboards?",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-105",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"rain jacket\" and finish on the results page sorted by Price: High to Low.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "rain\\W*jackets?",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-106",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"beanie\" and finish on the results page sorted by Price: High to Low.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "beanies?",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-107",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_review-rank",
+   "split": "seen",
+   "goal": "Search for \"wallet\" and finish on the results page sorted by Avg. Customer Review.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wallets?",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-108",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"led strip lights\" and finish on the results page sorted by Avg. Customer Review.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "led\\W*strip\\W*lights?",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-109",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_review-rank",
+   "split": "seen",
+   "goal": "Search for \"dish rack\" and finish on the results page sorted by Avg. Customer Review.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "dish\\W*racks?",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-110",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"garden hose\" and finish on the results page sorted by Avg. Customer Review.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "garden\\W*hoses?",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-111",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_stars",
+   "split": "seen",
+   "goal": "Search for \"umbrella\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "umbrellas?",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-112",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_stars",
+   "split": "heldout",
+   "goal": "Search for \"blender\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "blenders?",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-113",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_stars",
+   "split": "seen",
+   "goal": "Search for \"night light\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "night\\W*lights?",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-114",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_stars",
+   "split": "heldout",
+   "goal": "Search for \"flashlight\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "flashlights?",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-115",
+   "difficulty": "medium",
+   "category": "comparison_and_filters",
+   "family": "search_1_stars",
+   "split": "seen",
+   "goal": "Search for \"bird feeder\" and finish on the results page filtered to 4 Stars & Up.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bird\\W*feeders?",
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-116",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Lighting & Ceiling Fans category page, then open its Ceiling Fans & Accessories category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^495362$"
+    },
+    "url": "https://www.amazon.com/b?node=495362",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Lighting & Ceiling Fans",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^495224$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-117",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Lighting & Ceiling Fans category page, then open its Wall Light Fixtures category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^5486429011$"
+    },
+    "url": "https://www.amazon.com/b?node=5486429011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Lighting & Ceiling Fans",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^495224$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-118",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Home Audio category page, then open its Home Theater Audio category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^9977442011$"
+    },
+    "url": "https://www.amazon.com/b?node=9977442011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Home Audio",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^667846011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-119",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Tool Organizers category page, then open its Tool Bags category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^553578$"
+    },
+    "url": "https://www.amazon.com/b?node=553578",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Tool Organizers",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^13400691$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-120",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Lamps, Bases & Shades category page, then open its Floor Lamps category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^1063294$"
+    },
+    "url": "https://www.amazon.com/b?node=1063294",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Lamps, Bases & Shades",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^3736561$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-121",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Power & Hand Tools category page, then open its Tool Organizers category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^13400691$"
+    },
+    "url": "https://www.amazon.com/b?node=13400691",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Power & Hand Tools",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^328182011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-122",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Electronics category page, then open its Headphones & Earbuds category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^172541$"
+    },
+    "url": "https://www.amazon.com/b?node=172541",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Electronics",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^172282$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-123",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Power & Hand Tools category page, then open its Power Tool Parts & Accessories category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^552262$"
+    },
+    "url": "https://www.amazon.com/b?node=552262",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Power & Hand Tools",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^328182011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-124",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Lighting & Ceiling Fans category page, then open its Novelty Lighting category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^3736531$"
+    },
+    "url": "https://www.amazon.com/b?node=3736531",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Lighting & Ceiling Fans",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^495224$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-125",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Sports & Outdoors category page, then open its Hunting category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^213022094011$"
+    },
+    "url": "https://www.amazon.com/b?node=213022094011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Sports & Outdoors",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^220556511011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-126",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Cats category page, then open its Cat Feeding & Watering Supplies category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975259011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975259011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Cats",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2975241011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-127",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Sports & Outdoors category page, then open its Fishing category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^213022484011$"
+    },
+    "url": "https://www.amazon.com/b?node=213022484011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Sports & Outdoors",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^220556511011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-128",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Sports & Outdoors category page, then open its Fitness category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^212930541011$"
+    },
+    "url": "https://www.amazon.com/b?node=212930541011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Sports & Outdoors",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^220556511011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-129",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Computers & Accessories category page, then open its Computer Accessories & Peripherals category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^172456$"
+    },
+    "url": "https://www.amazon.com/b?node=172456",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Computers & Accessories",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^541966$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-130",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Dogs category page, then open its Dog Apparel & Accessories category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975313011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975313011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Dogs",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2975312011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-131",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Kitchen & Bath Fixtures category page, then open its Kitchen Fixtures category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^680340011$"
+    },
+    "url": "https://www.amazon.com/b?node=680340011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Kitchen & Bath Fixtures",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^3754161$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-132",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Computers & Accessories category page, then open its Data Storage and Drives category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^1292110011$"
+    },
+    "url": "https://www.amazon.com/b?node=1292110011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Computers & Accessories",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^541966$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-133",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Pet Supplies category page, then open its Birds category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^2975221011$"
+    },
+    "url": "https://www.amazon.com/b?node=2975221011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Pet Supplies",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2619533011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-134",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "heldout",
+   "goal": "Go to the Lamps, Bases & Shades category page, then open its Table Lamps category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^1063296$"
+    },
+    "url": "https://www.amazon.com/b?node=1063296",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Lamps, Bases & Shades",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^3736561$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-135",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "family": "category_chain",
+   "split": "seen",
+   "goal": "Go to the Cats category page, then open its Cat Beds category and finish there (category pages, not search results).",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+    "params": {
+     "node": "^3024128011$"
+    },
+    "url": "https://www.amazon.com/b?node=3024128011",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title.",
+    "via": [
+     {
+      "label": "Cats",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2975241011$"
+      }
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-136",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "heldout",
+   "goal": "Go to the Pet Supplies department page, then search for \"dog bowl\" and finish on the results sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "dog\\W*bowls?",
+     "s": "^price-asc-rank$"
+    },
+    "via": [
+     {
+      "label": "Pet Supplies",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2619533011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-137",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "seen",
+   "goal": "Go to the Pet Supplies department page, then search for \"cat scratching post\" and finish on the results sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "cat\\W*scratching\\W*posts?",
+     "s": "^price-desc-rank$"
+    },
+    "via": [
+     {
+      "label": "Pet Supplies",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2619533011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-138",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "heldout",
+   "goal": "Go to the Sports & Outdoors department page, then search for \"foam roller\" and finish on the results sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "foam\\W*rollers?",
+     "s": "^review-rank$"
+    },
+    "via": [
+     {
+      "label": "Sports & Outdoors",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^220556511011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-139",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "seen",
+   "goal": "Go to the Sports & Outdoors department page, then search for \"sleeping bag\" and finish on the results sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "sleeping\\W*bags?",
+     "s": "^price-asc-rank$"
+    },
+    "via": [
+     {
+      "label": "Sports & Outdoors",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^220556511011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-140",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "heldout",
+   "goal": "Go to the Toys & Games department page, then search for \"board game\" and finish on the results sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "board\\W*games?",
+     "s": "^price-desc-rank$"
+    },
+    "via": [
+     {
+      "label": "Toys & Games",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^165793011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-141",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "seen",
+   "goal": "Go to the Toys & Games department page, then search for \"jigsaw puzzle\" and finish on the results sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "jigsaw\\W*puzzles?",
+     "s": "^review-rank$"
+    },
+    "via": [
+     {
+      "label": "Toys & Games",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^165793011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-142",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "heldout",
+   "goal": "Go to the Computers & Accessories department page, then search for \"mouse pad\" and finish on the results sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "mouse\\W*pads?",
+     "s": "^price-asc-rank$"
+    },
+    "via": [
+     {
+      "label": "Computers & Accessories",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^541966$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-143",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "seen",
+   "goal": "Go to the Computers & Accessories department page, then search for \"flash drive\" and finish on the results sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "flash\\W*drives?",
+     "s": "^price-desc-rank$"
+    },
+    "via": [
+     {
+      "label": "Computers & Accessories",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^541966$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-144",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "heldout",
+   "goal": "Go to the Home Audio department page, then search for \"bluetooth speaker\" and finish on the results sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bluetooth\\W*speakers?",
+     "s": "^review-rank$"
+    },
+    "via": [
+     {
+      "label": "Home Audio",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^667846011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-145",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "department_then_search",
+   "split": "seen",
+   "goal": "Go to the Appliances department page, then search for \"air fryer\" and finish on the results sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "air\\W*fryers?",
+     "s": "^price-asc-rank$"
+    },
+    "via": [
+     {
+      "label": "Appliances",
+      "path": "^/gp/browse\\.html|(^|/)b(/|$)",
+      "params": {
+       "node": "^2619525011$"
+      }
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts. The run must pass through the department page first."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-146",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Searching and Browsing for Items\" help page, then open the \"Tax, Regulatory Fees, and Tax Exemptions\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Tax,\\ Regulatory\\ Fees,\\ and\\ Tax\\ Exemptions(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G7MYTK9H5NVW7QVW",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Searching and Browsing for Items",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Searching\\ and\\ Browsing\\ for\\ Items(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-147",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Amazon.com Privacy Notice\" help page, then open the \"Community Guidelines\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Community\\ Guidelines(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLHXEX85MENUE4XF",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Amazon.com Privacy Notice",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Amazon\\.com\\ Privacy\\ Notice(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-148",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Ordering\" help page, then open the \"Tracking your package\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Tracking\\ your\\ package(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GENAFPTNLHV7ZACW",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Ordering",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Ordering(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-149",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Ordering\" help page, then open the \"Find a Missing Package that Shows as Delivered\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Find\\ a\\ Missing\\ Package\\ that\\ Shows\\ as\\ Delivered(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GCU8BWGTQNJKQEBS",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Ordering",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Ordering(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-150",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Ordering\" help page, then open the \"Find a Missing Item from Your Amazon Order\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Find\\ a\\ Missing\\ Item\\ from\\ Your\\ Amazon\\ Order(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GBMLFNK3RUBUAYTX",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Ordering",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Ordering(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-151",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Searching and Browsing for Items\" help page, then open the \"Refunds and Returns on Amazon Now\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Refunds\\ and\\ Returns\\ on\\ Amazon\\ Now(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TrFBEqNFsi9qSUO1CW",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Searching and Browsing for Items",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Searching\\ and\\ Browsing\\ for\\ Items(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-152",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Searching and Browsing for Items\" help page, then open the \"Quantity Limit\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Quantity\\ Limit(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVMU4A8KZ54WP4MP",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Searching and Browsing for Items",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Searching\\ and\\ Browsing\\ for\\ Items(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-153",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Recommendations\" help page, then open the \"Add a Shopping Profile\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Add\\ a\\ Shopping\\ Profile(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TE9UR1c1VsPhWeLGcl",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Recommendations",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Recommendations(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-154",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Amazon.com Privacy Notice\" help page, then open the \"Sign out of Your Amazon Account on the Amazon Website\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Sign\\ out\\ of\\ Your\\ Amazon\\ Account\\ on\\ the\\ Amazon\\ Website(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GQL359FK7DM8294C",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Amazon.com Privacy Notice",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Amazon\\.com\\ Privacy\\ Notice(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-155",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Amazon.com Privacy Notice\" help page, then open the \"Alexa, Echo Devices, and Your Privacy\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Alexa,\\ Echo\\ Devices,\\ and\\ Your\\ Privacy(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GVP69FUJ48X9DK8V",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Amazon.com Privacy Notice",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Amazon\\.com\\ Privacy\\ Notice(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-156",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "heldout",
+   "goal": "From the Help & Contact Us page, open the \"Ordering\" help page, then open the \"Product Safety and Recalls\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Product\\ Safety\\ and\\ Recalls(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLD7VXFKV4AWU78X",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Ordering",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Ordering(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-157",
+   "difficulty": "hard",
+   "category": "customer_service",
+   "family": "help_chain",
+   "split": "seen",
+   "goal": "From the Help & Contact Us page, open the \"Searching and Browsing for Items\" help page, then open the \"Change Your Purchase Settings\" article from it.",
+   "expected_steps": "4-7",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "^/gp/help/customer/display\\.html",
+    "title": "^Change\\ Your\\ Purchase\\ Settings(\\s*-|$)",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GDZ8ZNZDSTL6ZYCP",
+    "source": "Observed by the site-map explorer (site_map/site_map.sqlite3): the page loaded with this title. Keyed by title, so any node id showing this article counts.",
+    "via": [
+     {
+      "label": "Searching and Browsing for Items",
+      "path": "^/gp/help/customer/display\\.html",
+      "title": "^Searching\\ and\\ Browsing\\ for\\ Items(\\s*-|$)"
+     }
+    ]
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-158",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"pet bed\", then finish on the results page with the maximum price set to at most $30 and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "pet\\W*beds?",
+     "high-price": {
+      "max": 30
+     },
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-159",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"pencil case\", then finish on the results page with the maximum price set to at most $10 and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "pencil\\W*cases?",
+     "high-price": {
+      "max": 10
+     },
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-160",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"wall clock\", then finish on the results page with the maximum price set to at most $25 and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wall\\W*clocks?",
+     "high-price": {
+      "max": 25
+     },
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-161",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"bookends\", then finish on the results page with the maximum price set to at most $15 and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bookends?",
+     "high-price": {
+      "max": 15
+     },
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-162",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"dog leash\", then finish on the results page with the maximum price set to at most $15 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "dog\\W*leashs?",
+     "high-price": {
+      "max": 15
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-163",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_review-rank",
+   "split": "seen",
+   "goal": "Search for \"throw pillow\", then finish on the results page with the maximum price set to at most $20 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "throw\\W*pillows?",
+     "high-price": {
+      "max": 20
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-164",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"kitchen timer\", then finish on the results page with the maximum price set to at most $10 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "kitchen\\W*timers?",
+     "high-price": {
+      "max": 10
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-165",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_review-rank",
+   "split": "seen",
+   "goal": "Search for \"extension cord\", then finish on the results page with the maximum price set to at most $15 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "extension\\W*cords?",
+     "high-price": {
+      "max": 15
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-166",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_stars",
+   "split": "heldout",
+   "goal": "Search for \"tire pressure gauge\", then finish on the results page with the maximum price set to at most $10 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "tire\\W*pressure\\W*gauges?",
+     "high-price": {
+      "max": 10
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-167",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_stars",
+   "split": "seen",
+   "goal": "Search for \"resistance bands\", then finish on the results page with the maximum price set to at most $15 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "resistance\\W*bands?",
+     "high-price": {
+      "max": 15
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-168",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_stars",
+   "split": "heldout",
+   "goal": "Search for \"candles\", then finish on the results page with the maximum price set to at most $15 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "candles?",
+     "high-price": {
+      "max": 15
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-169",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_max_stars",
+   "split": "seen",
+   "goal": "Search for \"monitor stand\", then finish on the results page with the maximum price set to at most $30 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "monitor\\W*stands?",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-170",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"storage bins\", then finish on the results page with the minimum price set to at least $25 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "storage\\W*bins?",
+     "low-price": {
+      "min": 25
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-171",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_review-rank",
+   "split": "seen",
+   "goal": "Search for \"tennis balls\", then finish on the results page with the minimum price set to at least $10 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "tennis\\W*balls?",
+     "low-price": {
+      "min": 10
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-172",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"sticky notes\", then finish on the results page with the minimum price set to at least $10 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "sticky\\W*notes?",
+     "low-price": {
+      "min": 10
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-173",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_review-rank",
+   "split": "seen",
+   "goal": "Search for \"screen protector\", then finish on the results page with the minimum price set to at least $10 and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "screen\\W*protectors?",
+     "low-price": {
+      "min": 10
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-174",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_stars",
+   "split": "heldout",
+   "goal": "Search for \"yoga mat\", then finish on the results page with the minimum price set to at least $25 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "yoga\\W*mats?",
+     "low-price": {
+      "min": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-175",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_stars",
+   "split": "seen",
+   "goal": "Search for \"phone charger\", then finish on the results page with the minimum price set to at least $15 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "phone\\W*chargers?",
+     "low-price": {
+      "min": 15
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-176",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_stars",
+   "split": "heldout",
+   "goal": "Search for \"water filter pitcher\", then finish on the results page with the minimum price set to at least $30 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "water\\W*filter\\W*pitchers?",
+     "low-price": {
+      "min": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-177",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_min_stars",
+   "split": "seen",
+   "goal": "Search for \"electric toothbrush\", then finish on the results page with the minimum price set to at least $40 and filtered to 4 Stars & Up.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "electric\\W*toothbrushs?",
+     "low-price": {
+      "min": 40
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-178",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-asc-rank",
+   "split": "heldout",
+   "goal": "Search for \"picture frame\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "picture\\W*frames?",
+     "rh": "p_72",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-179",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-asc-rank",
+   "split": "seen",
+   "goal": "Search for \"fish tank\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "fish\\W*tanks?",
+     "rh": "p_72",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-180",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-asc-rank",
+   "split": "heldout",
+   "goal": "Search for \"gel pens\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "gel\\W*pens?",
+     "rh": "p_72",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-181",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-asc-rank",
+   "split": "seen",
+   "goal": "Search for \"car phone mount\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: Low to High.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "car\\W*phone\\W*mounts?",
+     "rh": "p_72",
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-182",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"tape measure\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "tape\\W*measures?",
+     "rh": "p_72",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-183",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"headphones\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "headphones?",
+     "rh": "p_72",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-184",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-desc-rank",
+   "split": "heldout",
+   "goal": "Search for \"tripod\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "tripods?",
+     "rh": "p_72",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-185",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_price-desc-rank",
+   "split": "seen",
+   "goal": "Search for \"wall hooks\", then finish on the results page filtered to 4 Stars & Up and sorted by Price: High to Low.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wall\\W*hooks?",
+     "rh": "p_72",
+     "s": "^price-desc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-186",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"webcam\", then finish on the results page filtered to 4 Stars & Up and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "webcams?",
+     "rh": "p_72",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-187",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_review-rank",
+   "split": "seen",
+   "goal": "Search for \"cat toy\", then finish on the results page filtered to 4 Stars & Up and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "cat\\W*toys?",
+     "rh": "p_72",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-188",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_review-rank",
+   "split": "heldout",
+   "goal": "Search for \"running shoes\", then finish on the results page filtered to 4 Stars & Up and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "running\\W*shoes?",
+     "rh": "p_72",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-189",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_2_stars_review-rank",
+   "split": "seen",
+   "goal": "Search for \"soccer ball\", then finish on the results page filtered to 4 Stars & Up and sorted by Avg. Customer Review.",
+   "expected_steps": "5-8",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "soccer\\W*balls?",
+     "rh": "p_72",
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-190",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "heldout",
+   "goal": "Search for \"luggage scale\", then finish on the results page filtered to 4 Stars & Up, with the maximum price set to at most $10 and sorted by Price: Low to High.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "luggage\\W*scales?",
+     "rh": "p_72",
+     "high-price": {
+      "max": 10
+     },
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-191",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "seen",
+   "goal": "Search for \"frying pan\", then finish on the results page filtered to 4 Stars & Up, with the minimum price set to at least $30 and sorted by Avg. Customer Review.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "frying\\W*pans?",
+     "rh": "p_72",
+     "low-price": {
+      "min": 30
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-192",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "heldout",
+   "goal": "Search for \"hammock\", then finish on the results page filtered to 4 Stars & Up, with the maximum price set to at most $40 and sorted by Price: Low to High.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "hammocks?",
+     "rh": "p_72",
+     "high-price": {
+      "max": 40
+     },
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-193",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "seen",
+   "goal": "Search for \"coffee grinder\", then finish on the results page filtered to 4 Stars & Up, with the minimum price set to at least $30 and sorted by Avg. Customer Review.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "coffee\\W*grinders?",
+     "rh": "p_72",
+     "low-price": {
+      "min": 30
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-194",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "heldout",
+   "goal": "Search for \"dumbbells\", then finish on the results page filtered to 4 Stars & Up, with the maximum price set to at most $40 and sorted by Price: Low to High.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "dumbbells?",
+     "rh": "p_72",
+     "high-price": {
+      "max": 40
+     },
+     "s": "^price-asc-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-195",
+   "difficulty": "hard",
+   "category": "comparison_and_filters",
+   "family": "search_3",
+   "split": "seen",
+   "goal": "Search for \"camping lantern\", then finish on the results page filtered to 4 Stars & Up, with the minimum price set to at least $25 and sorted by Avg. Customer Review.",
+   "expected_steps": "7-10",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "camping\\W*lanterns?",
+     "rh": "p_72",
+     "low-price": {
+      "min": 25
+     },
+     "s": "^review-rank$"
+    },
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-196",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "search_then_product",
+   "split": "heldout",
+   "goal": "Search for \"ice cube tray\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of one of those results. Do not add anything to the cart.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "label": "refined results",
+      "path": "^/s/?$",
+      "params": {
+       "k": "ice\\W*cube\\W*trays?",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      }
+     }
+    ],
+    "source": "Pattern: any product page counts after passing through the refined results."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-197",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "search_then_product",
+   "split": "seen",
+   "goal": "Search for \"phone stand\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of one of those results. Do not add anything to the cart.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "label": "refined results",
+      "path": "^/s/?$",
+      "params": {
+       "k": "phone\\W*stands?",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      }
+     }
+    ],
+    "source": "Pattern: any product page counts after passing through the refined results."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-198",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "search_then_product",
+   "split": "heldout",
+   "goal": "Search for \"whiteboard\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of one of those results. Do not add anything to the cart.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "label": "refined results",
+      "path": "^/s/?$",
+      "params": {
+       "k": "whiteboards?",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      }
+     }
+    ],
+    "source": "Pattern: any product page counts after passing through the refined results."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-199",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "search_then_product",
+   "split": "seen",
+   "goal": "Search for \"cooler bag\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of one of those results. Do not add anything to the cart.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "label": "refined results",
+      "path": "^/s/?$",
+      "params": {
+       "k": "cooler\\W*bags?",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      }
+     }
+    ],
+    "source": "Pattern: any product page counts after passing through the refined results."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v4-200",
+   "difficulty": "hard",
+   "category": "multi_step_research",
+   "family": "search_then_product",
+   "split": "heldout",
+   "goal": "Search for \"alarm clock\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of one of those results. Do not add anything to the cart.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "/dp/|/gp/aw/d/|/gp/product/",
+    "via": [
+     {
+      "label": "refined results",
+      "path": "^/s/?$",
+      "params": {
+       "k": "alarm\\W*clocks?",
+       "rh": "p_72",
+       "s": "^price-asc-rank$"
+      }
+     }
+    ],
+    "source": "Pattern: any product page counts after passing through the refined results."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  }
+ ]
+}

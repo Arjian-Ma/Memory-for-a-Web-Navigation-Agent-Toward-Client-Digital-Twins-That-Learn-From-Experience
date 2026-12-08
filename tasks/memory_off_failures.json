@@ -1,0 +1,209 @@
+{
+  "version": 3.1,
+  "description": "The 9 tasks from amazon_goals_v3_gold.json that failed all 5 attempts with memory off in runs/experiments/memory-2026-11-05_16-55-23 (v3-042 excluded: it passed once re-scored).",
+  "source_task_set": "tasks/amazon_goals_v3_gold.json",
+  "tasks": [
+    {
+      "id": "v3-013",
+      "difficulty": "easy",
+      "category": "preferences_and_settings",
+      "goal": "Go to the notification preferences page. Do not change any setting, list, order or address.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/preferences/cpc",
+        "landmarks": [
+          "Account and shipping",
+          "Deals and recommendations"
+        ],
+        "url": "https://www.amazon.com/preferences/cpc/homepage/account-shipping/",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-023",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Go to the Patio, Lawn & Garden department page.",
+      "expected_steps": "3-5",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^2972638011$"
+        },
+        "landmarks": [
+          "Shop by category"
+        ],
+        "url": "https://www.amazon.com/Patio-Lawn-Garden/b/?node=2972638011",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-025",
+      "difficulty": "medium",
+      "category": "shopping_navigation",
+      "goal": "Go to the Notebooks & Writing Pads category page (a department category page, not search results).",
+      "expected_steps": "3-6",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "(^|/)b(/|$)",
+        "params": {
+          "node": "^1069756$"
+        },
+        "title": "Notebooks",
+        "url": "https://www.amazon.com/Notebook/b?node=1069756",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-034",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Use the search box on an Amazon Help page (not the product search) to go to the help article about refund timelines.",
+      "expected_steps": "5-8",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^TJkZiKeRDMMCIPH9RH$"
+        },
+        "title": "Refund Timelines",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TJkZiKeRDMMCIPH9RH",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-035",
+      "difficulty": "medium",
+      "category": "customer_service",
+      "goal": "Go to the Shipping and Delivery help page, then open its help article about late deliveries.",
+      "expected_steps": "5-7",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GL669SSDXFCJ2ZA6$"
+        },
+        "title": "Delayed Deliveries",
+        "via": [
+          {
+            "path": "^/gp/help/customer/display\\.html",
+            "params": {
+              "nodeId": "^GGE5X8EV7VNVTK6R$"
+            },
+            "label": "Shipping and Delivery help"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GL669SSDXFCJ2ZA6",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05).",
+        "notes": "Assumes the late-deliveries link from Shipping and Delivery leads to \"Amazon Delayed Deliveries\" (both pages were recorded; the link between them was not)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-039",
+      "difficulty": "hard",
+      "category": "customer_service",
+      "goal": "Starting from Your Orders, go to Customer Service and finish on the help article about printing an invoice.",
+      "expected_steps": "5-9",
+      "gold_page": {
+        "kind": "fixed",
+        "path": "^/gp/help/customer/display\\.html",
+        "params": {
+          "nodeId": "^GRPUHK7RCNVRBURD$"
+        },
+        "landmarks": [
+          "Print an Invoice"
+        ],
+        "via": [
+          {
+            "path": "^/gp/css/order-history|^/your-orders|^/gp/your-account/order-history",
+            "label": "Your Orders"
+          },
+          {
+            "path": "^/hz/contact-us|^/gp/help/customer",
+            "label": "Customer Service"
+          }
+        ],
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+        "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-043",
+      "difficulty": "hard",
+      "category": "comparison_and_filters",
+      "goal": "Search for \"desk lamp\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "desk lamp",
+          "high-price": {
+            "max": 30
+          },
+          "rh": "p_72"
+        },
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-044",
+      "difficulty": "hard",
+      "category": "multi_step_research",
+      "goal": "Search for \"desk lamp\", filter to 4 Stars & Up, sort by Price: Low to High, and finish on the product page of a result that is not marked Sponsored.",
+      "expected_steps": "8-12",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "/dp/|/gp/aw/d/|/gp/product/",
+        "via": [
+          {
+            "path": "^/s/?$",
+            "params": {
+              "k": "desk lamp",
+              "rh": "p_72",
+              "s": "^price-asc-rank$"
+            },
+            "label": "filtered and sorted results"
+          }
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    },
+    {
+      "id": "v3-049",
+      "difficulty": "hard",
+      "category": "shopping_navigation",
+      "goal": "Go to the Patio, Lawn & Garden department page, then search for \"plant pot\" and finish on the results sorted by Price: High to Low.",
+      "expected_steps": "6-9",
+      "gold_page": {
+        "kind": "pattern",
+        "path": "^/s/?$",
+        "params": {
+          "k": "plant pot",
+          "s": "^price-desc-rank$"
+        },
+        "via": [
+          {
+            "path": "(^|/)b(/|$)",
+            "params": {
+              "node": "^2972638011$"
+            },
+            "label": "Patio, Lawn & Garden"
+          }
+        ],
+        "source": "Pattern: live results change, so any page of this type with these refinements counts."
+      },
+      "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+ "base": "v3-043",
+ "description": "30 tasks similar to v3-043 (Search for \"desk lamp\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up). Answer keys check the results-page URL: search term, price and the 4 Stars & Up filter.",
+ "tasks": [
+  {
+   "id": "v3-043-s01",
+   "group": "same product, other price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?lamps?",
+     "high-price": {
+      "max": 20
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s02",
+   "group": "same product, other price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?lamps?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s03",
+   "group": "same product, other price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $40, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?lamps?",
+     "high-price": {
+      "max": 40
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s04",
+   "group": "same product, other price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $50, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?lamps?",
+     "high-price": {
+      "max": 50
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s05",
+   "group": "same product, other price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $60, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?lamps?",
+     "high-price": {
+      "max": 60
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s06",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"water bottle\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "water.?bottles?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s07",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"yoga mat\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "yoga.?mats?",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s08",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"coffee mug\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "coffee.?mugs?",
+     "high-price": {
+      "max": 20
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s09",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"backpack\", set the maximum price to at most $40, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "backpacks?",
+     "high-price": {
+      "max": 40
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s10",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"throw pillow\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "throw.?pillows?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s11",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"phone stand\", set the maximum price to at most $15, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "phone.?stands?",
+     "high-price": {
+      "max": 15
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s12",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"laptop stand\", set the maximum price to at most $35, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "laptop.?stands?",
+     "high-price": {
+      "max": 35
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s13",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"wall clock\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "wall.?clocks?",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s14",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"cutting board\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "cutting.?boards?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s15",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"bath towel\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bath.?towels?",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s16",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"mouse pad\", set the maximum price to at most $15, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "mouse.?pads?",
+     "high-price": {
+      "max": 15
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s17",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"picture frame\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "picture.?frames?",
+     "high-price": {
+      "max": 20
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s18",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"kitchen scale\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "kitchen.?scales?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s19",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"alarm clock\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "alarm.?clocks?",
+     "high-price": {
+      "max": 25
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s20",
+   "group": "other product, same filters",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"travel mug\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "travel.?mugs?",
+     "high-price": {
+      "max": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s21",
+   "group": "other product, price only",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"scented candle\" and finish on the results page with the maximum price set to at most $20 (the nearest slider step is fine).",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "scented.?candles?",
+     "high-price": {
+      "max": 20
+     }
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s22",
+   "group": "other product, price only",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"desk organizer\" and finish on the results page with the maximum price set to at most $30 (the nearest slider step is fine).",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "desk.?organizers?",
+     "high-price": {
+      "max": 30
+     }
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s23",
+   "group": "other product, price only",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"shower curtain\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "shower.?curtains?",
+     "high-price": {
+      "max": 25
+     }
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s24",
+   "group": "other product, price only",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"umbrella\" and finish on the results page with the maximum price set to at most $30 (the nearest slider step is fine).",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "umbrellas?",
+     "high-price": {
+      "max": 30
+     }
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s25",
+   "group": "other product, price only",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"lunch box\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "lunch.?boxs?",
+     "high-price": {
+      "max": 25
+     }
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s26",
+   "group": "other product, minimum price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"office chair\", set the minimum price to at least $100, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "office.?chairs?",
+     "low-price": {
+      "min": 100
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s27",
+   "group": "other product, minimum price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"blender\", set the minimum price to at least $50, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "blenders?",
+     "low-price": {
+      "min": 50
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s28",
+   "group": "other product, minimum price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"bookshelf\", set the minimum price to at least $60, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "bookshelfs?",
+     "low-price": {
+      "min": 60
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s29",
+   "group": "other product, minimum price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"electric kettle\", set the minimum price to at least $30, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "electric.?kettles?",
+     "low-price": {
+      "min": 30
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-043-s30",
+   "group": "other product, minimum price",
+   "category": "comparison_and_filters",
+   "goal": "Search for \"rug\", set the minimum price to at least $40, and finish on those results filtered to 4 Stars & Up.",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "rugs?",
+     "low-price": {
+      "min": 40
+     },
+     "rh": "p_72"
+    },
+    "source": "Pattern, generated from v3-043: any results page with this search term and these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  }
+ ]
+}

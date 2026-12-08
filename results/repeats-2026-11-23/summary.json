@@ -1,0 +1,608 @@
+{
+ "progress": [
+  {
+   "set": "v4",
+   "condition": "off",
+   "round": 1,
+   "done": 200,
+   "total": 200,
+   "status": "finished, finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "off",
+   "round": 2,
+   "done": 200,
+   "total": 200,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "off",
+   "round": 3,
+   "done": 200,
+   "total": 200,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "off",
+   "round": 4,
+   "done": 200,
+   "total": 200,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "on",
+   "round": 1,
+   "done": 200,
+   "total": 200,
+   "status": "finished, finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "on",
+   "round": 2,
+   "done": 200,
+   "total": 200,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "on",
+   "round": 3,
+   "done": 200,
+   "total": 200,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v4",
+   "condition": "on",
+   "round": 4,
+   "done": 200,
+   "total": 200,
+   "status": "finished, finished, finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "off",
+   "round": 1,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "off",
+   "round": 2,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "off",
+   "round": 3,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "off",
+   "round": 4,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "on",
+   "round": 1,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "on",
+   "round": 2,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "on",
+   "round": 3,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "v3",
+   "condition": "on",
+   "round": 4,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "off",
+   "round": 1,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "off",
+   "round": 2,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "off",
+   "round": 3,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "off",
+   "round": 4,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "on",
+   "round": 1,
+   "done": 50,
+   "total": 50,
+   "status": "finished",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "on",
+   "round": 2,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "on",
+   "round": 3,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  },
+  {
+   "set": "ebay",
+   "condition": "on",
+   "round": 4,
+   "done": 0,
+   "total": 50,
+   "status": "not started",
+   "left_out": 0
+  }
+ ],
+ "groups": {
+  "all": {
+   "off": {
+    "tasks": 250,
+    "runs": 1000,
+    "pass_rate": 0.638,
+    "ci": [
+     0.592,
+     0.682
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 102,
+     "3": 42,
+     "2": 35,
+     "1": 34,
+     "0": 37
+    },
+    "tasks_with_all_runs": 250,
+    "mean_steps": 14.245,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 228315.422,
+    "median_tokens": 72933.0,
+    "mean_calls": 14.567,
+    "mean_seconds": 66.776725,
+    "step_limit": 177
+   },
+   "on": {
+    "tasks": 250,
+    "runs": 1000,
+    "pass_rate": 0.813,
+    "ci": [
+     0.768,
+     0.852
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 171,
+     "3": 27,
+     "2": 18,
+     "1": 12,
+     "0": 22
+    },
+    "tasks_with_all_runs": 250,
+    "mean_steps": 9.174,
+    "median_steps": 5.0,
+    "min_steps": 0,
+    "max_steps": 40,
+    "mean_tokens": 140393.939,
+    "median_tokens": 54670.0,
+    "mean_calls": 9.52,
+    "mean_seconds": 47.001887,
+    "step_limit": 83
+   }
+  },
+  "seen": {
+   "off": {
+    "tasks": 150,
+    "runs": 600,
+    "pass_rate": 0.6233333333333333,
+    "ci": [
+     0.5616666666666666,
+     0.6816666666666666
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 61,
+     "3": 21,
+     "2": 22,
+     "1": 23,
+     "0": 23
+    },
+    "tasks_with_all_runs": 150,
+    "mean_steps": 14.45,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 232465.515,
+    "median_tokens": 72423.0,
+    "mean_calls": 14.761666666666667,
+    "mean_seconds": 67.724125,
+    "step_limit": 116
+   },
+   "on": {
+    "tasks": 150,
+    "runs": 600,
+    "pass_rate": 0.855,
+    "ci": [
+     0.8083333333333333,
+     0.8983333333333333
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 113,
+     "3": 15,
+     "2": 6,
+     "1": 4,
+     "0": 12
+    },
+    "tasks_with_all_runs": 150,
+    "mean_steps": 8.051666666666666,
+    "median_steps": 5.0,
+    "min_steps": 0,
+    "max_steps": 40,
+    "mean_tokens": 95732.17666666667,
+    "median_tokens": 27933.0,
+    "mean_calls": 7.236666666666666,
+    "mean_seconds": 36.602605,
+    "step_limit": 39
+   }
+  },
+  "v4_seen": {
+   "off": {
+    "tasks": 100,
+    "runs": 400,
+    "pass_rate": 0.645,
+    "ci": [
+     0.575,
+     0.715
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 41,
+     "3": 16,
+     "2": 14,
+     "1": 18,
+     "0": 11
+    },
+    "tasks_with_all_runs": 100,
+    "mean_steps": 14.79,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 254917.9625,
+    "median_tokens": 74389.5,
+    "mean_calls": 15.145,
+    "mean_seconds": 73.070455,
+    "step_limit": 81
+   },
+   "on": {
+    "tasks": 100,
+    "runs": 400,
+    "pass_rate": 0.8975,
+    "ci": [
+     0.8525,
+     0.9375
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 77,
+     "3": 14,
+     "2": 3,
+     "1": 3,
+     "0": 3
+    },
+    "tasks_with_all_runs": 100,
+    "mean_steps": 7.22,
+    "median_steps": 5.0,
+    "min_steps": 2,
+    "max_steps": 40,
+    "mean_tokens": 83135.6375,
+    "median_tokens": 27516.5,
+    "mean_calls": 6.1325,
+    "mean_seconds": 33.8572975,
+    "step_limit": 16
+   }
+  },
+  "v4_heldout": {
+   "off": {
+    "tasks": 100,
+    "runs": 400,
+    "pass_rate": 0.66,
+    "ci": [
+     0.5875,
+     0.73
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 41,
+     "3": 21,
+     "2": 13,
+     "1": 11,
+     "0": 14
+    },
+    "tasks_with_all_runs": 100,
+    "mean_steps": 13.9375,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 222090.2825,
+    "median_tokens": 73458.0,
+    "mean_calls": 14.275,
+    "mean_seconds": 65.355625,
+    "step_limit": 61
+   },
+   "on": {
+    "tasks": 100,
+    "runs": 400,
+    "pass_rate": 0.75,
+    "ci": [
+     0.68,
+     0.815
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 58,
+     "3": 12,
+     "2": 12,
+     "1": 8,
+     "0": 10
+    },
+    "tasks_with_all_runs": 100,
+    "mean_steps": 10.8575,
+    "median_steps": 5.0,
+    "min_steps": 0,
+    "max_steps": 40,
+    "mean_tokens": 207386.5825,
+    "median_tokens": 85804.5,
+    "mean_calls": 12.945,
+    "mean_seconds": 62.60081,
+    "step_limit": 44
+   }
+  },
+  "v3": {
+   "off": {
+    "tasks": 50,
+    "runs": 200,
+    "pass_rate": 0.58,
+    "ci": [
+     0.465,
+     0.69
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 20,
+     "3": 5,
+     "2": 8,
+     "1": 5,
+     "0": 12
+    },
+    "tasks_with_all_runs": 50,
+    "mean_steps": 13.77,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 187560.62,
+    "median_tokens": 65479.5,
+    "mean_calls": 13.995,
+    "mean_seconds": 57.031465,
+    "step_limit": 35
+   },
+   "on": {
+    "tasks": 50,
+    "runs": 200,
+    "pass_rate": 0.77,
+    "ci": [
+     0.655,
+     0.87
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 36,
+     "3": 1,
+     "2": 3,
+     "1": 1,
+     "0": 9
+    },
+    "tasks_with_all_runs": 50,
+    "mean_steps": 9.715,
+    "median_steps": 5.0,
+    "min_steps": 0,
+    "max_steps": 40,
+    "mean_tokens": 120925.255,
+    "median_tokens": 28016.0,
+    "mean_calls": 9.445,
+    "mean_seconds": 42.09322,
+    "step_limit": 23
+   }
+  },
+  "v4": {
+   "off": {
+    "tasks": 200,
+    "runs": 800,
+    "pass_rate": 0.6525,
+    "ci": [
+     0.60375,
+     0.70375
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 82,
+     "3": 37,
+     "2": 27,
+     "1": 29,
+     "0": 25
+    },
+    "tasks_with_all_runs": 200,
+    "mean_steps": 14.36375,
+    "median_steps": 6.0,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 238504.1225,
+    "median_tokens": 74282.5,
+    "mean_calls": 14.71,
+    "mean_seconds": 69.21304,
+    "step_limit": 142
+   },
+   "on": {
+    "tasks": 200,
+    "runs": 800,
+    "pass_rate": 0.82375,
+    "ci": [
+     0.78,
+     0.86375
+    ],
+    "runs_per_task": 4,
+    "consistency": {
+     "4": 135,
+     "3": 26,
+     "2": 15,
+     "1": 11,
+     "0": 13
+    },
+    "tasks_with_all_runs": 200,
+    "mean_steps": 9.03875,
+    "median_steps": 5.0,
+    "min_steps": 0,
+    "max_steps": 40,
+    "mean_tokens": 145261.11,
+    "median_tokens": 60859.5,
+    "mean_calls": 9.53875,
+    "mean_seconds": 48.22905375,
+    "step_limit": 60
+   }
+  },
+  "ebay": {
+   "off": {
+    "tasks": 50,
+    "runs": 50,
+    "pass_rate": 0.36,
+    "ci": [
+     0.22,
+     0.5
+    ],
+    "runs_per_task": 1,
+    "consistency": {
+     "1": 18,
+     "0": 32
+    },
+    "tasks_with_all_runs": 50,
+    "mean_steps": 6.84,
+    "median_steps": 6.0,
+    "min_steps": 2,
+    "max_steps": 33,
+    "mean_tokens": 45871.46,
+    "median_tokens": 33580.5,
+    "mean_calls": 6.88,
+    "mean_seconds": 25.48946,
+    "step_limit": 0
+   },
+   "on": {
+    "tasks": 50,
+    "runs": 50,
+    "pass_rate": 0.36,
+    "ci": [
+     0.24,
+     0.48
+    ],
+    "runs_per_task": 1,
+    "consistency": {
+     "1": 18,
+     "0": 32
+    },
+    "tasks_with_all_runs": 50,
+    "mean_steps": 6.02,
+    "median_steps": 5.5,
+    "min_steps": 1,
+    "max_steps": 40,
+    "mean_tokens": 39076.88,
+    "median_tokens": 32302.5,
+    "mean_calls": 7.62,
+    "mean_seconds": 27.56878,
+    "step_limit": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "hard-pilot-v1",
+  "description": "Five diverse non-payment Amazon tasks selected from amazon_goals_v2.",
+  "tasks": [
+    {
+      "id": "goal-018",
+      "category": "address_navigation",
+      "goal": "Navigate to Your Addresses, then return to Your Account and report the two page headings.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-043",
+      "category": "customer_service",
+      "goal": "Find a help page about finding an invoice and report its title and URL.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately.",
+      "reference_target": {
+        "title": "Print an Invoice - Amazon Customer Service",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GRPUHK7RCNVRBURD",
+        "verified_on": "2026-11-04",
+        "verification": "Opened in the Amazon browser profile; HTTP 200, title and invoice guidance observed.",
+        "exhaustive": false
+      }
+    },
+    {
+      "id": "goal-066",
+      "category": "comparison_and_filters",
+      "goal": "Search for USB-C cables and apply a price filter so results cost strictly more than $50 USD (minimum $50.01). Report the applied price filter and the results-page URL. Do not add anything to the cart.",
+      "evaluation": "Pass only if observed page evidence confirms an applied price filter with a minimum strictly greater than $50 USD, and the answer reports the filter and results-page URL. Sorting by price, typing a price without applying it, or merely finding individual products above $50 is insufficient. A $50 inclusive minimum does not meet the strict threshold. If the filter cannot be applied or verified, mark fail."
+    },
+    {
+      "id": "goal-093",
+      "category": "multi_step_research",
+      "goal": "Find two desk lamps, compare their listed prices, then open the cheaper listing and report its brightness controls.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    },
+    {
+      "id": "goal-094",
+      "category": "multi_step_research",
+      "goal": "Find a backpack, inspect its laptop-size claim, then locate Amazon accessibility help and report both URLs.",
+      "evaluation": "Manual: compare the final answer, actions and captured page evidence with every requirement in the goal; mark unavailable, blocked, or insufficient evidence separately."
+    }
+  ]
+}

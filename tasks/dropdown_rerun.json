@@ -1,0 +1,71 @@
+{
+ "version": 3.1,
+ "description": "The 3 tasks blocked by the dropdown bug in memory-2026-11-05_21-22-03; rerun after the fix.",
+ "source_task_set": "tasks/amazon_goals_v3_gold.json",
+ "tasks": [
+  {
+   "id": "v3-023",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Go to the Patio, Lawn & Garden department page.",
+   "expected_steps": "3-5",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^2972638011$"
+    },
+    "landmarks": [
+     "Shop by category"
+    ],
+    "url": "https://www.amazon.com/Patio-Lawn-Garden/b/?node=2972638011",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-025",
+   "difficulty": "medium",
+   "category": "shopping_navigation",
+   "goal": "Go to the Notebooks & Writing Pads category page (a department category page, not search results).",
+   "expected_steps": "3-6",
+   "gold_page": {
+    "kind": "fixed",
+    "path": "(^|/)b(/|$)",
+    "params": {
+     "node": "^1069756$"
+    },
+    "title": "Notebooks",
+    "url": "https://www.amazon.com/Notebook/b?node=1069756",
+    "source": "Observed in recorded runs of the pilot-new-account profile (2026-10-29 to 2026-11-05)."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  },
+  {
+   "id": "v3-049",
+   "difficulty": "hard",
+   "category": "shopping_navigation",
+   "goal": "Go to the Patio, Lawn & Garden department page, then search for \"plant pot\" and finish on the results sorted by Price: High to Low.",
+   "expected_steps": "6-9",
+   "gold_page": {
+    "kind": "pattern",
+    "path": "^/s/?$",
+    "params": {
+     "k": "plant pot",
+     "s": "^price-desc-rank$"
+    },
+    "via": [
+     {
+      "path": "(^|/)b(/|$)",
+      "params": {
+       "node": "^2972638011$"
+      },
+      "label": "Patio, Lawn & Garden"
+     }
+    ],
+    "source": "Pattern: live results change, so any page of this type with these refinements counts."
+   },
+   "evaluation": "Pass when the agent's final page is the gold page (deterministic page comparison)."
+  }
+ ]
+}

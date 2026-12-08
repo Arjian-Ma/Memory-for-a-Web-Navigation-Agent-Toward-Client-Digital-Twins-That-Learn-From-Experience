@@ -1,0 +1,57 @@
+{
+ "kind": "paraphrase",
+ "runs": 8,
+ "conditions": {
+  "off": {
+   "runs": 4,
+   "passes": 1,
+   "pass_rate": 0.25,
+   "pass_rate_95ci": [
+    0.046,
+    0.699
+   ],
+   "mean_decisions": 21.75,
+   "mean_model_calls": 22.5,
+   "runs_with_rejected_done": 1,
+   "mean_tokens": 300960.25,
+   "mean_seconds": 85.93,
+   "terminations": {
+    "agent_done": 2,
+    "action_limit": 2
+   },
+   "pass_rate_by_group": {
+    "close rewording": "1/4"
+   }
+  },
+  "on": {
+   "runs": 4,
+   "passes": 4,
+   "pass_rate": 1.0,
+   "pass_rate_95ci": [
+    0.51,
+    1.0
+   ],
+   "mean_decisions": 3.0,
+   "mean_model_calls": 3.75,
+   "runs_with_rejected_done": 0,
+   "mean_tokens": 14512.25,
+   "mean_seconds": 16.82,
+   "terminations": {
+    "agent_done": 4
+   },
+   "scenarios": {
+    "same": 4
+   },
+   "pass_rate_by_scenario": {
+    "same": "4/4"
+   },
+   "mean_replayed_steps": 2.0,
+   "runs_where_a_replayed_route_broke": 0,
+   "runs_that_left_the_plan": 0,
+   "runs_with_replans": 0,
+   "pass_rate_by_group": {
+    "close rewording": "4/4"
+   }
+  }
+ }
+}

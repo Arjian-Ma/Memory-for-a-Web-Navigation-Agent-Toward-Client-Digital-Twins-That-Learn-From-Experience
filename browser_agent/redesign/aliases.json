@@ -1,0 +1,6 @@
+{
+  "note": "Groups of site-map page keys that show the same page at different addresses. Add a group only after checking in a browser that every address shows the same page.",
+  "groups": [
+    ["/gp/orc/returns/homepage.html", "/returns"]
+  ]
+}

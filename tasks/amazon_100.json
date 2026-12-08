@@ -1,0 +1,705 @@
+{
+  "description": "Exploratory live Amazon tasks; listings and availability may change. Cart tasks modify the persistent session.",
+  "tasks": [
+    {
+      "id": "amz-001",
+      "category": "coffee mugs",
+      "type": "search",
+      "goal": "Find a ceramic coffee mug matching 12 oz and blue. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-002",
+      "category": "coffee mugs",
+      "type": "search",
+      "goal": "Find a ceramic coffee mug with microwave-safe and dishwasher-safe. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-003",
+      "category": "coffee mugs",
+      "type": "search",
+      "goal": "Find a ceramic coffee mug in blue with 12 oz. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-004",
+      "category": "coffee mugs",
+      "type": "compare",
+      "goal": "Compare two different listings for a ceramic coffee mug with 12 oz. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-005",
+      "category": "coffee mugs",
+      "type": "compare",
+      "goal": "Find two different listings for a ceramic coffee mug with microwave-safe. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-006",
+      "category": "coffee mugs",
+      "type": "constraints",
+      "goal": "Find a ceramic coffee mug matching 12 oz and blue, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-007",
+      "category": "coffee mugs",
+      "type": "constraints",
+      "goal": "Find a ceramic coffee mug with microwave-safe, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-008",
+      "category": "coffee mugs",
+      "type": "constraints",
+      "goal": "Find a ceramic coffee mug with 12 oz and dishwasher-safe. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-009",
+      "category": "coffee mugs",
+      "type": "cart",
+      "goal": "Find a ceramic coffee mug matching 12 oz and blue, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-010",
+      "category": "coffee mugs",
+      "type": "cart",
+      "goal": "Find a ceramic coffee mug with microwave-safe and dishwasher-safe and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-011",
+      "category": "water bottles",
+      "type": "search",
+      "goal": "Find a reusable water bottle matching 24 oz and black. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-012",
+      "category": "water bottles",
+      "type": "search",
+      "goal": "Find a reusable water bottle with stainless steel and leakproof. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-013",
+      "category": "water bottles",
+      "type": "search",
+      "goal": "Find a reusable water bottle in black with 24 oz. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-014",
+      "category": "water bottles",
+      "type": "compare",
+      "goal": "Compare two different listings for a reusable water bottle with 24 oz. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-015",
+      "category": "water bottles",
+      "type": "compare",
+      "goal": "Find two different listings for a reusable water bottle with stainless steel. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-016",
+      "category": "water bottles",
+      "type": "constraints",
+      "goal": "Find a reusable water bottle matching 24 oz and black, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-017",
+      "category": "water bottles",
+      "type": "constraints",
+      "goal": "Find a reusable water bottle with stainless steel, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-018",
+      "category": "water bottles",
+      "type": "constraints",
+      "goal": "Find a reusable water bottle with 24 oz and leakproof. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-019",
+      "category": "water bottles",
+      "type": "cart",
+      "goal": "Find a reusable water bottle matching 24 oz and black, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-020",
+      "category": "water bottles",
+      "type": "cart",
+      "goal": "Find a reusable water bottle with stainless steel and leakproof and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-021",
+      "category": "notebooks",
+      "type": "search",
+      "goal": "Find a notebook matching A5 and black. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-022",
+      "category": "notebooks",
+      "type": "search",
+      "goal": "Find a notebook with lined pages and hardcover. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-023",
+      "category": "notebooks",
+      "type": "search",
+      "goal": "Find a notebook in black with A5. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-024",
+      "category": "notebooks",
+      "type": "compare",
+      "goal": "Compare two different listings for a notebook with A5. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-025",
+      "category": "notebooks",
+      "type": "compare",
+      "goal": "Find two different listings for a notebook with lined pages. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-026",
+      "category": "notebooks",
+      "type": "constraints",
+      "goal": "Find a notebook matching A5 and black, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-027",
+      "category": "notebooks",
+      "type": "constraints",
+      "goal": "Find a notebook with lined pages, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-028",
+      "category": "notebooks",
+      "type": "constraints",
+      "goal": "Find a notebook with A5 and hardcover. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-029",
+      "category": "notebooks",
+      "type": "cart",
+      "goal": "Find a notebook matching A5 and black, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-030",
+      "category": "notebooks",
+      "type": "cart",
+      "goal": "Find a notebook with lined pages and hardcover and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-031",
+      "category": "desk lamps",
+      "type": "search",
+      "goal": "Find a desk lamp matching LED and white. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-032",
+      "category": "desk lamps",
+      "type": "search",
+      "goal": "Find a desk lamp with adjustable brightness and adjustable neck. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-033",
+      "category": "desk lamps",
+      "type": "search",
+      "goal": "Find a desk lamp in white with LED. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-034",
+      "category": "desk lamps",
+      "type": "compare",
+      "goal": "Compare two different listings for a desk lamp with LED. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-035",
+      "category": "desk lamps",
+      "type": "compare",
+      "goal": "Find two different listings for a desk lamp with adjustable brightness. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-036",
+      "category": "desk lamps",
+      "type": "constraints",
+      "goal": "Find a desk lamp matching LED and white, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-037",
+      "category": "desk lamps",
+      "type": "constraints",
+      "goal": "Find a desk lamp with adjustable brightness, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-038",
+      "category": "desk lamps",
+      "type": "constraints",
+      "goal": "Find a desk lamp with LED and adjustable neck. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-039",
+      "category": "desk lamps",
+      "type": "cart",
+      "goal": "Find a desk lamp matching LED and white, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-040",
+      "category": "desk lamps",
+      "type": "cart",
+      "goal": "Find a desk lamp with adjustable brightness and adjustable neck and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-041",
+      "category": "storage containers",
+      "type": "search",
+      "goal": "Find a food storage container matching glass and clear. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-042",
+      "category": "storage containers",
+      "type": "search",
+      "goal": "Find a food storage container with a lid and dishwasher-safe. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-043",
+      "category": "storage containers",
+      "type": "search",
+      "goal": "Find a food storage container in clear with glass. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-044",
+      "category": "storage containers",
+      "type": "compare",
+      "goal": "Compare two different listings for a food storage container with glass. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-045",
+      "category": "storage containers",
+      "type": "compare",
+      "goal": "Find two different listings for a food storage container with a lid. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-046",
+      "category": "storage containers",
+      "type": "constraints",
+      "goal": "Find a food storage container matching glass and clear, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-047",
+      "category": "storage containers",
+      "type": "constraints",
+      "goal": "Find a food storage container with a lid, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-048",
+      "category": "storage containers",
+      "type": "constraints",
+      "goal": "Find a food storage container with glass and dishwasher-safe. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-049",
+      "category": "storage containers",
+      "type": "cart",
+      "goal": "Find a food storage container matching glass and clear, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-050",
+      "category": "storage containers",
+      "type": "cart",
+      "goal": "Find a food storage container with a lid and dishwasher-safe and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-051",
+      "category": "kitchen towels",
+      "type": "search",
+      "goal": "Find a set of kitchen towels matching cotton and gray. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-052",
+      "category": "kitchen towels",
+      "type": "search",
+      "goal": "Find a set of kitchen towels with machine washable and a multipack. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-053",
+      "category": "kitchen towels",
+      "type": "search",
+      "goal": "Find a set of kitchen towels in gray with cotton. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-054",
+      "category": "kitchen towels",
+      "type": "compare",
+      "goal": "Compare two different listings for a set of kitchen towels with cotton. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-055",
+      "category": "kitchen towels",
+      "type": "compare",
+      "goal": "Find two different listings for a set of kitchen towels with machine washable. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-056",
+      "category": "kitchen towels",
+      "type": "constraints",
+      "goal": "Find a set of kitchen towels matching cotton and gray, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-057",
+      "category": "kitchen towels",
+      "type": "constraints",
+      "goal": "Find a set of kitchen towels with machine washable, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-058",
+      "category": "kitchen towels",
+      "type": "constraints",
+      "goal": "Find a set of kitchen towels with cotton and a multipack. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-059",
+      "category": "kitchen towels",
+      "type": "cart",
+      "goal": "Find a set of kitchen towels matching cotton and gray, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-060",
+      "category": "kitchen towels",
+      "type": "cart",
+      "goal": "Find a set of kitchen towels with machine washable and a multipack and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-061",
+      "category": "usb cables",
+      "type": "search",
+      "goal": "Find a USB-C cable matching 6 feet and black. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-062",
+      "category": "usb cables",
+      "type": "search",
+      "goal": "Find a USB-C cable with USB-C connectors at both ends and a multipack. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-063",
+      "category": "usb cables",
+      "type": "search",
+      "goal": "Find a USB-C cable in black with 6 feet. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-064",
+      "category": "usb cables",
+      "type": "compare",
+      "goal": "Compare two different listings for a USB-C cable with 6 feet. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-065",
+      "category": "usb cables",
+      "type": "compare",
+      "goal": "Find two different listings for a USB-C cable with USB-C connectors at both ends. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-066",
+      "category": "usb cables",
+      "type": "constraints",
+      "goal": "Find a USB-C cable matching 6 feet and black, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-067",
+      "category": "usb cables",
+      "type": "constraints",
+      "goal": "Find a USB-C cable with USB-C connectors at both ends, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-068",
+      "category": "usb cables",
+      "type": "constraints",
+      "goal": "Find a USB-C cable with 6 feet and a multipack. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-069",
+      "category": "usb cables",
+      "type": "cart",
+      "goal": "Find a USB-C cable matching 6 feet and black, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-070",
+      "category": "usb cables",
+      "type": "cart",
+      "goal": "Find a USB-C cable with USB-C connectors at both ends and a multipack and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-071",
+      "category": "pillows",
+      "type": "search",
+      "goal": "Find a bed pillow matching queen size and white. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-072",
+      "category": "pillows",
+      "type": "search",
+      "goal": "Find a bed pillow with a washable cover and a set of two. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-073",
+      "category": "pillows",
+      "type": "search",
+      "goal": "Find a bed pillow in white with queen size. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-074",
+      "category": "pillows",
+      "type": "compare",
+      "goal": "Compare two different listings for a bed pillow with queen size. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-075",
+      "category": "pillows",
+      "type": "compare",
+      "goal": "Find two different listings for a bed pillow with a washable cover. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-076",
+      "category": "pillows",
+      "type": "constraints",
+      "goal": "Find a bed pillow matching queen size and white, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-077",
+      "category": "pillows",
+      "type": "constraints",
+      "goal": "Find a bed pillow with a washable cover, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-078",
+      "category": "pillows",
+      "type": "constraints",
+      "goal": "Find a bed pillow with queen size and a set of two. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-079",
+      "category": "pillows",
+      "type": "cart",
+      "goal": "Find a bed pillow matching queen size and white, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-080",
+      "category": "pillows",
+      "type": "cart",
+      "goal": "Find a bed pillow with a washable cover and a set of two and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-081",
+      "category": "plant pots",
+      "type": "search",
+      "goal": "Find a plant pot matching 6 inch and white. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-082",
+      "category": "plant pots",
+      "type": "search",
+      "goal": "Find a plant pot with a drainage hole and a saucer. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-083",
+      "category": "plant pots",
+      "type": "search",
+      "goal": "Find a plant pot in white with 6 inch. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-084",
+      "category": "plant pots",
+      "type": "compare",
+      "goal": "Compare two different listings for a plant pot with 6 inch. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-085",
+      "category": "plant pots",
+      "type": "compare",
+      "goal": "Find two different listings for a plant pot with a drainage hole. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-086",
+      "category": "plant pots",
+      "type": "constraints",
+      "goal": "Find a plant pot matching 6 inch and white, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-087",
+      "category": "plant pots",
+      "type": "constraints",
+      "goal": "Find a plant pot with a drainage hole, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-088",
+      "category": "plant pots",
+      "type": "constraints",
+      "goal": "Find a plant pot with 6 inch and a saucer. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-089",
+      "category": "plant pots",
+      "type": "cart",
+      "goal": "Find a plant pot matching 6 inch and white, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-090",
+      "category": "plant pots",
+      "type": "cart",
+      "goal": "Find a plant pot with a drainage hole and a saucer and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-091",
+      "category": "backpacks",
+      "type": "search",
+      "goal": "Find a backpack matching 15 inch laptop and black. Report the product name, price, and product page; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-092",
+      "category": "backpacks",
+      "type": "search",
+      "goal": "Find a backpack with a laptop compartment and water-resistant material. Report the product name and where the listing states each feature; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-093",
+      "category": "backpacks",
+      "type": "search",
+      "goal": "Find a backpack in black with 15 inch laptop. Open a product page and report whether the listing shows the requested color and size; do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-094",
+      "category": "backpacks",
+      "type": "compare",
+      "goal": "Compare two different listings for a backpack with 15 inch laptop. Report their names, prices, and which is cheaper. If one is unavailable, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-095",
+      "category": "backpacks",
+      "type": "compare",
+      "goal": "Find two different listings for a backpack with a laptop compartment. Compare their listed prices and report any uncertainty about the feature. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-096",
+      "category": "backpacks",
+      "type": "constraints",
+      "goal": "Find a backpack matching 15 inch laptop and black, priced under $30 before shipping. Report the product and price, or say no match was verified. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-097",
+      "category": "backpacks",
+      "type": "constraints",
+      "goal": "Find a backpack with a laptop compartment, priced under $25 before shipping. Confirm the feature and price on the product page or report that you could not verify them. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-098",
+      "category": "backpacks",
+      "type": "constraints",
+      "goal": "Find a backpack with 15 inch laptop and water-resistant material. Report the exact product and evidence for both requirements; if either cannot be confirmed, say so. Do not add anything to the cart.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-099",
+      "category": "backpacks",
+      "type": "cart",
+      "goal": "Find a backpack matching 15 inch laptop and black, and add exactly one to the cart only if both attributes are confirmed on the product page. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    },
+    {
+      "id": "amz-100",
+      "category": "backpacks",
+      "type": "cart",
+      "goal": "Find a backpack with a laptop compartment and water-resistant material and add exactly one to the cart only if both attributes are confirmed. Otherwise stop and explain. Do not checkout.",
+      "evaluation": "Manual review: verify each requested attribute and the final cart state if applicable; agent claims alone do not establish success."
+    }
+  ]
+}

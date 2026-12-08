@@ -1,0 +1,167 @@
+{
+ "kind": "similar",
+ "started_at": "2026-11-24T08:47:57-05:00",
+ "memory_snapshot_of": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/redesign_memory/tasks.sqlite3",
+ "tasks": [
+  {
+   "id": "v3-043-s01",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "group": "same product, other price"
+  },
+  {
+   "id": "v3-043-s02",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "same product, other price"
+  },
+  {
+   "id": "v3-043-s03",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $40, and finish on those results filtered to 4 Stars & Up.",
+   "group": "same product, other price"
+  },
+  {
+   "id": "v3-043-s04",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $50, and finish on those results filtered to 4 Stars & Up.",
+   "group": "same product, other price"
+  },
+  {
+   "id": "v3-043-s05",
+   "goal": "Search for \"desk lamp\", set the maximum price to at most $60, and finish on those results filtered to 4 Stars & Up.",
+   "group": "same product, other price"
+  },
+  {
+   "id": "v3-043-s06",
+   "goal": "Search for \"water bottle\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s07",
+   "goal": "Search for \"yoga mat\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s08",
+   "goal": "Search for \"coffee mug\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s09",
+   "goal": "Search for \"backpack\", set the maximum price to at most $40, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s10",
+   "goal": "Search for \"throw pillow\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s11",
+   "goal": "Search for \"phone stand\", set the maximum price to at most $15, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s12",
+   "goal": "Search for \"laptop stand\", set the maximum price to at most $35, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s13",
+   "goal": "Search for \"wall clock\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s14",
+   "goal": "Search for \"cutting board\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s15",
+   "goal": "Search for \"bath towel\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s16",
+   "goal": "Search for \"mouse pad\", set the maximum price to at most $15, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s17",
+   "goal": "Search for \"picture frame\", set the maximum price to at most $20, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s18",
+   "goal": "Search for \"kitchen scale\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s19",
+   "goal": "Search for \"alarm clock\", set the maximum price to at most $25, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s20",
+   "goal": "Search for \"travel mug\", set the maximum price to at most $30, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, same filters"
+  },
+  {
+   "id": "v3-043-s21",
+   "goal": "Search for \"scented candle\" and finish on the results page with the maximum price set to at most $20 (the nearest slider step is fine).",
+   "group": "other product, price only"
+  },
+  {
+   "id": "v3-043-s22",
+   "goal": "Search for \"desk organizer\" and finish on the results page with the maximum price set to at most $30 (the nearest slider step is fine).",
+   "group": "other product, price only"
+  },
+  {
+   "id": "v3-043-s23",
+   "goal": "Search for \"shower curtain\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "group": "other product, price only"
+  },
+  {
+   "id": "v3-043-s24",
+   "goal": "Search for \"umbrella\" and finish on the results page with the maximum price set to at most $30 (the nearest slider step is fine).",
+   "group": "other product, price only"
+  },
+  {
+   "id": "v3-043-s25",
+   "goal": "Search for \"lunch box\" and finish on the results page with the maximum price set to at most $25 (the nearest slider step is fine).",
+   "group": "other product, price only"
+  },
+  {
+   "id": "v3-043-s26",
+   "goal": "Search for \"office chair\", set the minimum price to at least $100, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, minimum price"
+  },
+  {
+   "id": "v3-043-s27",
+   "goal": "Search for \"blender\", set the minimum price to at least $50, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, minimum price"
+  },
+  {
+   "id": "v3-043-s28",
+   "goal": "Search for \"bookshelf\", set the minimum price to at least $60, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, minimum price"
+  },
+  {
+   "id": "v3-043-s29",
+   "goal": "Search for \"electric kettle\", set the minimum price to at least $30, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, minimum price"
+  },
+  {
+   "id": "v3-043-s30",
+   "goal": "Search for \"rug\", set the minimum price to at least $40, and finish on those results filtered to 4 Stars & Up.",
+   "group": "other product, minimum price"
+  }
+ ],
+ "title": "Similar tasks: similar_v3-043.json",
+ "profile": "pilot-new-account",
+ "max_actions": 40,
+ "max_actions_memory_off": 40,
+ "learn": false,
+ "runs": 60,
+ "runs_by_condition": {
+  "on": 30,
+  "off": 30
+ }
+}

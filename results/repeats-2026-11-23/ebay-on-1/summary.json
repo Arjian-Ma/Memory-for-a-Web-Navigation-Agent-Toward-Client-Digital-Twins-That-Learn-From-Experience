@@ -1,0 +1,1512 @@
+{
+  "agent": "redesign",
+  "memory": true,
+  "learn": false,
+  "task_set": "tasks/ebay_goals_gold.json",
+  "tasks": [
+    {
+      "id": "e-001",
+      "goal": "Go to the Electronics category page on eBay.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Electronics/bn_7000259124).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-001-2026-11-24_17-49-14-32dae/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 2,
+          "decision_model_calls": 2,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 15834,
+            "completion_tokens": 422,
+            "total_tokens": 16256
+          },
+          "replayed": 0,
+          "replans": 1,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 14.674,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-002",
+      "goal": "Go to the Toys & Hobbies category page on eBay.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Toys-Hobbies/220/bn_1865497).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-002-2026-11-24_17-49-31-39e50/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 3,
+          "decision_model_calls": 3,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 30072,
+            "completion_tokens": 460,
+            "total_tokens": 30532
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 30.121,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-003",
+      "goal": "Go to the Home & Garden category page on eBay.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Home-Garden/11700/bn_1853126).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-003-2026-11-24_17-50-05-040e1/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 2,
+          "decision_model_calls": 2,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 18386,
+            "completion_tokens": 477,
+            "total_tokens": 18863
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 21.056,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-004",
+      "goal": "From the eBay home page, open the Help & Contact page.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/home).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-004-2026-11-24_17-50-29-f8267/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 2,
+          "decision_model_calls": 2,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 13262,
+            "completion_tokens": 318,
+            "total_tokens": 13580
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 34.746,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-005",
+      "goal": "Open eBay's Shop by Category page that lists all categories.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: its URL path differs.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-005-2026-11-24_17-51-08-33f4e/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 11,
+          "decision_model_calls": 11,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 88036,
+            "completion_tokens": 1356,
+            "total_tokens": 89392
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 41.975,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-006",
+      "goal": "Search eBay for \"desk lamp\" and finish on the results page.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/sch/i.html?_nkw=desk+lamp&_sacat=0&_from=R40&_trksid=m570.l1313).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-006-2026-11-24_17-51-53-069a8/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 31043,
+            "completion_tokens": 801,
+            "total_tokens": 31844
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.324,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-007",
+      "goal": "Search eBay for \"yoga mat\" and finish on the results page.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/sch/i.html?_nkw=yoga+mat&_sacat=0&_from=R40&_trksid=m570.l1313).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-007-2026-11-24_17-52-20-00c1b/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 30986,
+            "completion_tokens": 814,
+            "total_tokens": 31800
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 23.639,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-008",
+      "goal": "Search eBay for \"bluetooth speaker\" and finish on the results page.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/sch/i.html?_nkw=bluetooth+speaker&_sacat=0&_from=R40&_trksid=m570.l1313).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-008-2026-11-24_17-52-46-0f9b1/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 7,
+          "decision_model_calls": 7,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 34211,
+            "completion_tokens": 838,
+            "total_tokens": 35049
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.338,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-009",
+      "goal": "Go to the eBay Help page \"Automatic bidding\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/bidding/automatic-bidding?id=4014).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-009-2026-11-24_17-53-13-643f6/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 33362,
+            "completion_tokens": 620,
+            "total_tokens": 33982
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 31.725,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-010",
+      "goal": "Go to the eBay Help page \"Making a Best Offer\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/buy-now/making-best-offer?id=4019&from=EBAY_AI&origin=EBAY_AI).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-010-2026-11-24_17-53-49-1c678/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 35006,
+            "completion_tokens": 691,
+            "total_tokens": 35697
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 32.067,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-011",
+      "goal": "Go to the eBay Help page \"Saved searches\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/finding-items-managing-purchases/save-search?id=4051&ra=true).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-011-2026-11-24_18-20-56-ec139/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 38687,
+            "completion_tokens": 682,
+            "total_tokens": 39369
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 38.136,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-012",
+      "goal": "Go to the eBay Help page \"eBay gift cards\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/paying-items/ebay-gift-cards?id=4640&from=EBAY_AI&origin=EBAY_AI).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-012-2026-11-24_17-54-35-cc535/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 34437,
+            "completion_tokens": 733,
+            "total_tokens": 35170
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 31.474,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-013",
+      "goal": "Go to the eBay Help page \"Tracking your item\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/shipping-delivery/tracking-item?id=4027).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-013-2026-11-24_17-55-06-8326a/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 23698,
+            "completion_tokens": 485,
+            "total_tokens": 24183
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.575,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-014",
+      "goal": "Go to the eBay Help page \"Protecting your account\".",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/account/protecting-account/protecting-account?id=4192&from=EBAY_AI&origin=EBAY_AI).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-014-2026-11-24_17-55-36-9e402/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 23437,
+            "completion_tokens": 474,
+            "total_tokens": 23911
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 29.251,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-015",
+      "goal": "Go to the eBay Golf Equipment category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Golf-Equipment/1513/bn_1849088).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-015-2026-11-24_17-56-09-879f4/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 49858,
+            "completion_tokens": 494,
+            "total_tokens": 50352
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.223,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-016",
+      "goal": "Go to the eBay Camping & Hiking category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Camping-Hiking-Equipment/16034/bn_1959887).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-016-2026-11-24_18-52-51-89371/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 45665,
+            "completion_tokens": 489,
+            "total_tokens": 46154
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 37.209,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-017",
+      "goal": "Go to the eBay Headphones category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "The agent did not finish (action_limit).",
+          "termination": "action_limit",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-017-2026-11-24_17-57-03-3645d/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 40,
+          "decision_model_calls": 40,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 382498,
+            "completion_tokens": 2715,
+            "total_tokens": 385213
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 86.913,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-018",
+      "goal": "Go to the eBay Makeup category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: its URL path differs.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-018-2026-11-24_17-58-30-dca29/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 26800,
+            "completion_tokens": 550,
+            "total_tokens": 27350
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 18.874,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-019",
+      "goal": "Go to the eBay Home Décor category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: its URL path differs.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-019-2026-11-24_17-58-52-80a9f/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 16618,
+            "completion_tokens": 525,
+            "total_tokens": 17143
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 14.574,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-020",
+      "goal": "Go to the eBay Building Toys category page (a category page, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Building-Toys/183446/bn_1865257).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-020-2026-11-24_18-22-03-a4741/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 27534,
+            "completion_tokens": 567,
+            "total_tokens": 28101
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 31.198,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-021",
+      "goal": "Search eBay for \"ceramic mug\" and finish on the results page sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-021-2026-11-24_17-59-28-8d999/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 7,
+          "decision_model_calls": 7,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 41087,
+            "completion_tokens": 977,
+            "total_tokens": 42064
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 31.829,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-022",
+      "goal": "Search eBay for \"backpack\" and finish on the results page sorted by \"Price + Shipping: highest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-022-2026-11-24_18-00-02-85db1/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 8,
+          "decision_model_calls": 8,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 44120,
+            "completion_tokens": 921,
+            "total_tokens": 45041
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 28.737,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-023",
+      "goal": "Search eBay for \"wireless mouse\" and finish on the results page sorted by \"Time: newly listed\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-023-2026-11-24_18-00-34-c9919/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 36581,
+            "completion_tokens": 906,
+            "total_tokens": 37487
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 26.68,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-024",
+      "goal": "Search eBay for \"water bottle\" and finish on the results page with the maximum price set to $20.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _udhi do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-024-2026-11-24_18-01-02-65f59/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 8,
+          "decision_model_calls": 8,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 44195,
+            "completion_tokens": 1010,
+            "total_tokens": 45205
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 30.948,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-025",
+      "goal": "Search eBay for \"mechanical keyboard\" and finish on the results page with the minimum price set to $50.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _udlo do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-025-2026-11-24_18-01-36-3e630/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 8,
+          "decision_model_calls": 8,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 44447,
+            "completion_tokens": 941,
+            "total_tokens": 45388
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 27.608,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-026",
+      "goal": "Search eBay for \"phone case\" and finish on the results page showing Buy It Now listings only.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_BIN do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-026-2026-11-24_18-02-06-f6555/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 27158,
+            "completion_tokens": 865,
+            "total_tokens": 28023
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 25.036,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-027",
+      "goal": "Search eBay for \"hdmi cable\" and finish on the results page filtered to Free Shipping.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_FS do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-027-2026-11-24_18-02-33-bfa02/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 36751,
+            "completion_tokens": 994,
+            "total_tokens": 37745
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 29.481,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-028",
+      "goal": "Search eBay for \"tripod\" and finish on the results page filtered to New condition.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_ItemCondition do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-028-2026-11-24_18-03-05-59a48/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 36626,
+            "completion_tokens": 797,
+            "total_tokens": 37423
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 27.039,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-029",
+      "goal": "Search eBay for \"wall clock\" and finish on the results page showing Auction listings only.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_Auction do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-029-2026-11-24_18-03-35-debc2/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 7,
+          "decision_model_calls": 7,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 34036,
+            "completion_tokens": 1034,
+            "total_tokens": 35070
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 28.399,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-030",
+      "goal": "Go to the eBay Sporting Goods category page, then open its Fishing category and finish there (category pages, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Fishing-Equipment-Supplies/1492/bn_1851047).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-030-2026-11-24_18-04-09-23909/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 3,
+          "decision_model_calls": 3,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 19989,
+            "completion_tokens": 596,
+            "total_tokens": 20585
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 22.043,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-031",
+      "goal": "Go to the eBay Home & Garden category page, then open its Bedding category and finish there (category pages, not search results).",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: its URL path differs.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-031-2026-11-24_18-04-38-c3874/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 16741,
+            "completion_tokens": 507,
+            "total_tokens": 17248
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 19.881,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-032",
+      "goal": "Go to the eBay Cameras & Photo category page, then open its Digital Cameras category and finish there (category pages, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Digital-Cameras/31388/bn_779).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-032-2026-11-24_18-42-02-60a7f/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 48301,
+            "completion_tokens": 463,
+            "total_tokens": 48764
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 28.979,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-033",
+      "goal": "Go to the eBay Health & Beauty category page, then open its Fragrances category and finish there (category pages, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Fragrances/180345/bn_1853074).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-033-2026-11-24_18-05-28-1c956/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 38435,
+            "completion_tokens": 627,
+            "total_tokens": 39062
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.013,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-034",
+      "goal": "Go to the eBay Toys & Hobbies category page, then open its Board Games category and finish there (category pages, not search results).",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/b/Board-Games/2550/bn_1914339).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-034-2026-11-24_18-23-04-90b60/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 7,
+          "decision_model_calls": 8,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 82847,
+            "completion_tokens": 850,
+            "total_tokens": 83697
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 37.281,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-035",
+      "goal": "From eBay's Help & Contact page, open the \"Buying\" help topic, then open the \"Retracting a bid\" article from it.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/buying/bidding/retracting-bid?id=4013).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-035-2026-11-24_18-06-34-3c589/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 27830,
+            "completion_tokens": 491,
+            "total_tokens": 28321
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 36.109,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-036",
+      "goal": "From eBay's Help & Contact page, open the \"Buying\" help topic, then open the \"Your Watchlist\" article from it.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "The agent did not finish (error).",
+          "termination": "error",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-036-2026-11-24_18-07-15-e52b6/trace.json",
+          "error": "A new tab opened outside amazon.com; stopping.",
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 32994,
+            "completion_tokens": 528,
+            "total_tokens": 33522
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 28.414,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-037",
+      "goal": "From eBay's Help & Contact page, open the \"Account\" help topic, then open the \"Messages\" article from it.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/account/messages/messages?id=4194).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-037-2026-11-24_18-07-43-b37a4/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 25629,
+            "completion_tokens": 536,
+            "total_tokens": 26165
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 26.377,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-038",
+      "goal": "From eBay's Help & Contact page, open the \"Account\" help topic, then open the \"Changing your username\" article from it.",
+      "attempts": [
+        {
+          "verdict": "pass",
+          "reason": "The agent finished on the gold page (https://www.ebay.com/help/account/changing-account-settings/changing-username?id=4198).",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-038-2026-11-24_18-08-15-f72e3/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 4,
+          "decision_model_calls": 4,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 24437,
+            "completion_tokens": 465,
+            "total_tokens": 24902
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 25.309,
+          "learned": null
+        }
+      ],
+      "outcome": "passed"
+    },
+    {
+      "id": "e-039",
+      "goal": "Search eBay for \"desk lamp\", then finish on the results page with the maximum price set to $30 and sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _udhi, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-039-2026-11-24_18-08-45-48e4c/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 31929,
+            "completion_tokens": 1162,
+            "total_tokens": 33091
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 28.299,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-040",
+      "goal": "Search eBay for \"headphones\", then finish on the results page filtered to New condition and sorted by \"Price + Shipping: highest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_ItemCondition, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-040-2026-11-24_18-09-16-c19f9/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 31096,
+            "completion_tokens": 986,
+            "total_tokens": 32082
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 25.959,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-041",
+      "goal": "Search eBay for \"coffee grinder\", then finish on the results page showing Buy It Now listings only and sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_BIN, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-041-2026-11-24_18-09-44-ddd16/trace.json",
+          "error": null,
+          "scenario": "transfer-none",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 1,
+          "tokens": {
+            "prompt_tokens": 25964,
+            "completion_tokens": 608,
+            "total_tokens": 26572
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 18.163,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-042",
+      "goal": "Search eBay for \"camping lantern\", then finish on the results page filtered to Free Shipping and with the maximum price set to $25.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_FS, _udhi do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-042-2026-11-24_18-10-05-d098c/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 32195,
+            "completion_tokens": 1130,
+            "total_tokens": 33325
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 27.06,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-043",
+      "goal": "Search eBay for \"bike lock\", then finish on the results page with the minimum price set to $20 and sorted by \"Time: newly listed\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters _udlo, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-043-2026-11-24_18-10-34-0d6b4/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 9,
+          "decision_model_calls": 9,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 49175,
+            "completion_tokens": 1130,
+            "total_tokens": 50305
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 37.946,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-044",
+      "goal": "Search eBay for \"board game\", then finish on the results page filtered to New condition and with the maximum price set to $40.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_ItemCondition, _udhi do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-044-2026-11-24_18-11-14-b4c4f/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 28704,
+            "completion_tokens": 1105,
+            "total_tokens": 29809
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 26.765,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-045",
+      "goal": "Search eBay for \"laptop sleeve\", then finish on the results page filtered to Free Shipping and sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_FS, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-045-2026-11-24_18-11-44-3cb2f/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 31642,
+            "completion_tokens": 1016,
+            "total_tokens": 32658
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 26.172,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-046",
+      "goal": "Search eBay for \"flash drive\", then finish on the results page showing Buy It Now listings only and with the minimum price set to $15.",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_BIN, _udlo do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-046-2026-11-24_18-12-12-49545/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 31352,
+            "completion_tokens": 1171,
+            "total_tokens": 32523
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 29.128,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-047",
+      "goal": "Search eBay for \"plant pot\", then finish on the results page filtered to New condition, with the maximum price set to $25 and sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_ItemCondition, _udhi, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-047-2026-11-24_18-12-44-d62ca/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 32577,
+            "completion_tokens": 1287,
+            "total_tokens": 33864
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 29.762,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-048",
+      "goal": "Search eBay for \"sunglasses\", then finish on the results page filtered to Free Shipping, showing Buy It Now listings only and sorted by \"Price + Shipping: highest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_FS, LH_BIN, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-048-2026-11-24_18-13-18-fc8e7/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 32003,
+            "completion_tokens": 1042,
+            "total_tokens": 33045
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 27.777,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-049",
+      "goal": "Search eBay for \"french press\", then finish on the results page filtered to New condition, with the minimum price set to $20 and sorted by \"Price + Shipping: lowest first\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_ItemCondition, _udlo, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-049-2026-11-24_18-13-49-e1c86/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 6,
+          "decision_model_calls": 6,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 32459,
+            "completion_tokens": 1274,
+            "total_tokens": 33733
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 31.424,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    },
+    {
+      "id": "e-050",
+      "goal": "Search eBay for \"dumbbells\", then finish on the results page showing Buy It Now listings only, with the maximum price set to $60 and sorted by \"Time: newly listed\".",
+      "attempts": [
+        {
+          "verdict": "fail",
+          "reason": "Gold page check failed: the final page is not the gold page: URL parameters LH_BIN, _udhi, _sop do not match.",
+          "termination": "agent_done",
+          "trace_path": "/Users/arjianma/Desktop/Vanguard/Week_7/browser-agent/runs/redesign-e-050-2026-11-24_18-14-22-c818a/trace.json",
+          "error": null,
+          "scenario": "transfer-similar",
+          "plan_mode": "guide",
+          "decisions": 5,
+          "decision_model_calls": 5,
+          "planning_model_calls": 2,
+          "tokens": {
+            "prompt_tokens": 28645,
+            "completion_tokens": 1064,
+            "total_tokens": 29709
+          },
+          "replayed": 0,
+          "replans": 0,
+          "left_at_step": null,
+          "broken_at": null,
+          "elapsed_seconds": 24.797,
+          "learned": null
+        }
+      ],
+      "outcome": "failed"
+    }
+  ],
+  "status": "finished",
+  "heldout_hidden": 0,
+  "site_map": "site_map/site_map.sqlite3",
+  "passed": 23
+}
