@@ -2,7 +2,7 @@
 
 **Toward client digital twins that learn from experience**
 
-[Paper, 12 pages (PDF)](paper/Memory_Web_Agent_Paper_12pages.pdf) · [Full paper with appendices (PDF)](paper/Memory_Web_Agent_Paper.pdf) · [Poster (PDF)](paper/Memory_Agent_Poster_36x24.pdf) · [Demo videos](media/) · [Results](results/)
+[Paper (PDF)](paper/Memory_Web_Agent_Paper_12pages.pdf) · [Poster (PDF)](paper/Memory_Agent_Poster_36x24.pdf) · [Demo videos](media/) · [Results](results/)
 
 A web navigation agent that works on amazon.com in a real Chrome browser. Its language model (gpt-4o-mini) never
 changes; the harness around it keeps a **procedural memory** of its own past runs: which route each task took, where
@@ -65,7 +65,7 @@ tasks/                Task sets with answer keys, and the scripts that build the
 tests/                Offline unit tests (no browser, no model)
 results/              Summaries of every run in the paper: main evaluation, pressure tests, eBay
 data/                 Task-memory snapshots from the evaluation
-paper/                Paper (12-page version, its Overleaf source, and the full version with appendices) and poster
+paper/                Paper (PDF and its Overleaf source) and poster
 media/                Demo videos: memory off vs memory on, and a held-out task
 docs/                 Figures from the paper, and the development notes of the earlier pilot agent
 ```

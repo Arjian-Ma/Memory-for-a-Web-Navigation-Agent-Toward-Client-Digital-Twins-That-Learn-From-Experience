@@ -22,12 +22,11 @@ Pass rates, steps, tokens and task counts match the paper. Two small differences
 
 | In the paper | Files |
 | --- | --- |
-| Table 1 (main results), Table 3 (difficulty), Figures 1–4, Tables C1–C5 | The round folders below, summarised in `repeats-2026-11-23/report.md` and `summary.json` |
-| Table 2 (paired permutation tests) | `repeats-2026-11-23/ab_test.md`, `ab_test.json` |
-| Table 4 and Figure 5 (the same task 50 times) | `repeats-2026-11-23/pressure/same/` |
-| Table 5 (50 rewordings) | `repeats-2026-11-23/pressure/paraphrase/` |
-| Figure 6 (held-out runs by what memory found) | The planning case of each memory-on attempt in the round folders |
-| Table 6 and Figure 7 (eBay) | `repeats-2026-11-23/ebay-off-1/`, `repeats-2026-11-23/ebay-on-1/` |
+| Table 5 (main results), Figures 2–4, consistency and difficulty in Section 6 | The round folders below, summarised in `repeats-2026-11-23/report.md` and `summary.json` |
+| Table 6 (paired permutation tests) | `repeats-2026-11-23/ab_test.md`, `ab_test.json` |
+| Table 7 (pressure tests: the same task 50 times, 50 rewordings) | `repeats-2026-11-23/pressure/same/`, `repeats-2026-11-23/pressure/paraphrase/` |
+| Figure 5 (held-out runs by what memory found) | The planning case of each memory-on attempt in the round folders |
+| Figure 6 and Section 8 (eBay) | `repeats-2026-11-23/ebay-off-1/`, `repeats-2026-11-23/ebay-on-1/` |
 
 `pressure/similar/` holds a third pressure test (30 tasks similar to v3-043) that the paper does not report.
 

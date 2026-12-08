@@ -1,0 +1,22 @@
+# Secrets and local settings
+.env
+.env.backup*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Browser profiles (signed-in sessions)
+.amazon-profile/
+.amazon-profiles/
+
+# Working data written when the agent runs (the paper's copies are in data/ and results/)
+runs/
+redesign_memory/
+site_map/
+action_memory/
+tasks/gold_pages/
+
+.DS_Store
+node_modules/
